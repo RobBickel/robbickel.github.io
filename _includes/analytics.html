@@ -1,5 +1,18 @@
 {% if site.data.settings.google-tag-manager %}
 <script>
+  // Consent (Google Consent Mode, "advanced"). Nothing is granted until the visitor accepts in the banner, which
+  // the TraffikCo tag in the GTM container shows (tkAbm.banner) and which remembers the choice in localStorage
+  // (tk_consent). Before that GA4 sends cookieless pings only, and the TraffikCo tag counts visits anonymously.
+  // Tags in the container that need consent (LinkedIn Insight) must require ad_storage.
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  (function () {
+    var c = null; try { c = localStorage.getItem('tk_consent'); } catch (e) {}
+    var g = c === '1' ? 'granted' : 'denied';
+    gtag('consent', 'default', { analytics_storage: g, ad_storage: g, ad_user_data: g, ad_personalization: g, wait_for_update: 500 });
+    window.tkAbm = { banner: { policy: '{{ site.github.url }}/privacy/' } };
+  })();
+
   // ga4Event(name, params): the container's "GA4 - site events" tag sends these to GA4.
   // ga4 is cleared first so one event's parameters don't carry into the next.
   window.dataLayer = window.dataLayer || [];
