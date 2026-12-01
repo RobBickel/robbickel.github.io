@@ -1,15 +1,23 @@
 {% if site.data.settings.google-tag-manager %}
 <script>
-  // Consent (Google Consent Mode, "advanced"). Nothing is granted until the visitor accepts in the banner, which
-  // the TraffikCo tag in the GTM container shows (tkAbm.banner) and which remembers the choice in localStorage
-  // (tk_consent). Before that GA4 sends cookieless pings only, and the TraffikCo tag counts visits anonymously.
-  // Tags in the container that need consent (LinkedIn Insight) must require ad_storage.
+  // Consent (Google Consent Mode). Visitors in the EEA, UK and Switzerland are "denied" until they accept in the
+  // banner, which the TraffikCo tag shows them (tkAbm.banner); Google applies the region list itself. Everyone else
+  // is opted in by default (advertising off with Global Privacy Control) and can opt out with "Cookie choices".
+  // A saved choice (localStorage tk_consent) always wins. Tags in the container that need consent (LinkedIn
+  // Insight) must require ad_storage.
   window.dataLayer = window.dataLayer || [];
   function gtag() { dataLayer.push(arguments); }
   (function () {
     var c = null; try { c = localStorage.getItem('tk_consent'); } catch (e) {}
-    var g = c === '1' ? 'granted' : 'denied';
-    gtag('consent', 'default', { analytics_storage: g, ad_storage: g, ad_user_data: g, ad_personalization: g, wait_for_update: 500 });
+    var gpc = navigator.globalPrivacyControl === true;
+    var g = function (b) { return b ? 'granted' : 'denied'; };
+    if (c === '1' || c === '0') {
+      gtag('consent', 'default', { analytics_storage: g(c === '1'), ad_storage: g(c === '1' && !gpc), ad_user_data: g(c === '1' && !gpc), ad_personalization: g(c === '1' && !gpc), wait_for_update: 500 });
+    } else {
+      gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500,
+        region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'] });
+      gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: g(!gpc), ad_user_data: g(!gpc), ad_personalization: g(!gpc) });
+    }
     window.tkAbm = { banner: { policy: '{{ site.github.url }}/privacy/' } };
   })();
 

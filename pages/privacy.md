@@ -13,8 +13,8 @@ This policy explains what information Rob Bickel Agency ("we," "us") collects th
 ## Information we collect
 
 - **Information you give us.** When you email us or submit a LinkedIn Lead Gen Form, we receive the details you provide, such as your name, email address, company, job title, and message.
-- **Usage information.** With your permission, our website uses Google Analytics, the LinkedIn Insight Tag and the TraffikCo site tag, which use cookies and similar technologies to collect information such as pages visited, referring sites, device and browser type, and approximate location. The TraffikCo tag may also record some visits (what is on screen and how the pointer moves, with anything typed into forms hidden) so we can improve the site; it never records visitors whose browser sends Global Privacy Control.
-- **Anonymous measurement.** Before you choose, or if you refuse, we still count visits without storing anything on your device: the pages viewed, how far you scroll and where you click, counted with a one-way code made from the day, your IP address and your browser type that changes every day. We may use your IP address to identify the company network you visit from. Google Analytics may receive cookieless signals that don't identify you.
+- **Usage information.** Our website uses Google Analytics, the LinkedIn Insight Tag and the TraffikCo site tag, which use cookies and similar technologies to collect information such as pages visited, referring sites, device and browser type, and approximate location. The TraffikCo tag may also record some visits (what is on screen and how the pointer moves, with anything typed into forms hidden) so we can improve the site; it never records visitors whose browser sends Global Privacy Control.
+- **Anonymous measurement.** If you are in the EEA, the UK or Switzerland and haven't chosen yet, or if you opt out, we still count visits without storing anything on your device: the pages viewed, how far you scroll and where you click, counted with a one-way code made from the day, your IP address and your browser type that changes every day. We may use your IP address to identify the company network you visit from. Google Analytics may receive cookieless signals that don't identify you.
 
 ## How we use it
 
@@ -32,7 +32,7 @@ We share information only with service providers that help us operate (for examp
 
 - You can unsubscribe from follow-up emails at any time by replying "unsubscribe."
 - You can ask us to access, correct, or delete your personal information by emailing [{{ site.data.settings.email }}](mailto:{{ site.data.settings.email }}).
-- <span id="cookies"></span>We ask before setting cookies that aren't needed to run the site. Change your answer at any time with **Cookie choices** in the footer. You can also block or delete cookies in your browser settings, and manage LinkedIn ad preferences in your LinkedIn account settings.
+- <span id="cookies"></span>If you are in the European Economic Area, the United Kingdom or Switzerland, we ask before setting cookies that aren't needed to run the site. Elsewhere, including all US states, they are on by default and you can turn them off; turning them off opts you out of the "sale" or "sharing" of personal information, and we treat the Global Privacy Control signal as an opt-out of advertising cookies. Change your answer at any time with **Cookie choices** in the footer. You can also block or delete cookies in your browser settings, and manage LinkedIn ad preferences in your LinkedIn account settings.
 
 ## Retention
 
