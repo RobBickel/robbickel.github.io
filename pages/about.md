@@ -36,4 +36,11 @@ Rob grew up off-grid in the interior of Alaska, which is a good education in kee
 - **Built for handoff.** Everything is documented so you could operate it yourself, or move to another provider, without disruption.
 - **Enterprise-ready terms.** One service agreement, flexible statements of work, and monthly itemized invoicing.
 
+## Software we've built and operated
+{: #products}
+
+{% include products.html %}
+
+We also take on [hardware and embedded engineering](/embedded-engineering/) for wireless devices, radar, and flight electronics.
+
 {% include contact-form.html service="Managed software" %}

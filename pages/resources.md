@@ -37,4 +37,6 @@ Practical guides for leaders responsible for business software they didn't build
 
 </div>
 
+{% include guide-signup.html %}
+
 {% include contact-form.html service="Managed software" %}

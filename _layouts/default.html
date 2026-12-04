@@ -206,6 +206,31 @@
         });
       });
 
+      // Guide updates signup: optional email capture beside the free guides.
+      document.querySelectorAll('.guide-signup').forEach(function (form) {
+        var status = form.querySelector('.form-status');
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var data = new FormData(form);
+          for (var u in utm) data.set(u, utm[u]);
+          var button = form.querySelector('button[type="submit"]');
+          button.disabled = true;
+          status.textContent = 'Sending…';
+          fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
+            .then(function (res) {
+              if (!res.ok) throw new Error(res.status);
+              form.reset();
+              form.classList.add('sent');
+              status.textContent = "Thanks. You'll get the next guide when it's published.";
+              if (window.ga4Event) ga4Event('guide_signup', { page_path: location.pathname, utm_campaign: utm.utm_campaign || '(none)', utm_content: utm.utm_content || '(none)' });
+            })
+            .catch(function () {
+              button.disabled = false;
+              status.textContent = 'Something went wrong sending that. Please try again, or email hello@robbickel.com.';
+            });
+        });
+      });
+
       // Sticky CTA bar (landing pages): visible once the hero is off screen, hidden while the form is visible.
       (function () {
         var bar = document.querySelector('.cta-sticky');
