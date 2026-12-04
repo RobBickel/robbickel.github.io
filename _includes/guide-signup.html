@@ -1,0 +1,22 @@
+{% comment %}
+  Optional email capture beside the free guides. The PDFs stay direct downloads; this only asks
+  for an address to send new guides to. Posts to the same Formspree form as the intake form.
+{% endcomment %}
+{% assign s = site.data.settings %}
+{% if s.formspree-id != '' %}
+<form class="guide-signup" action="https://formspree.io/f/{{ s.formspree-id }}" method="POST">
+  <input type="hidden" name="service" value="Guide updates">
+  <input type="hidden" name="page" value="{{ page.url }}">
+  <input type="hidden" name="_subject" value="Guide updates signup from robbickel.com">
+  <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div class="guide-signup-copy">
+    <h3>Want the next guide when it's published?</h3>
+    <p>Leave your email and I'll send new guides as they come out, a few times a year. No sales sequences, and you can stop them by replying "unsubscribe."</p>
+  </div>
+  <div class="guide-signup-fields">
+    <label><span class="sr-only">Work email</span><input type="email" name="email" required autocomplete="email" placeholder="you@company.com"></label>
+    <button type="submit" class="btn">Send me new guides</button>
+  </div>
+  <p class="form-status" role="status" aria-live="polite"></p>
+</form>
+{% endif %}

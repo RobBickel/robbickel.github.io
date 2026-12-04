@@ -2,6 +2,8 @@
 layout: default
 ---
 {% assign s = site.data.settings %}
+{% comment %} The products grid moved to the About page; old robbickel.com/#products links follow it. {% endcomment %}
+<script>if (location.hash === '#products' || location.hash === '#projects') location.replace('{{ site.github.url }}/about/#products');</script>
 
 <section class="hero">
   <div class="wrap hero-grid">
@@ -130,7 +132,6 @@ layout: default
         <a class="text-link" href="#start">Get urgent help <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
       </div>
     </div>
-    <p class="eng-crosslink">We engineer the hardware too: wireless devices, radar, and flight electronics. <a class="text-link" href="{{ site.github.url }}/embedded-engineering/">See hardware and embedded engineering <i class="fa fa-arrow-right" aria-hidden="true"></i></a></p>
   </div>
 </section>
 
@@ -157,31 +158,6 @@ layout: default
 
 {% include about-rob.html %}
 
-<section class="section section-alt" id="projects">
-  <span id="products" aria-hidden="true"></span>{% comment %} old anchor, kept so robbickel.com/#products still lands here {% endcomment %}
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Products</p>
-      <h2>Software we've built and operated.</h2>
-    </div>
-    {% comment %} name|domain|slug[|internal path] — a thumbnail at assets/img/projects/<slug>/thumbnail.png becomes the card background; an internal path links to a page on this site instead of the domain {% endcomment %}
-    {% assign products = "M2M Gateway|m2mgateway.net|m2mgateway_net,Kyooret|kyooret.com|kyooret_com,Traffik Co|traffikco.com|traffikco_com,GovScan|govscan.net|govscan_net,Facility Access Control|facilityaccesscontrol.com|facilityaccesscontrol_com,Mo Drones|modrones.com|modrones_com,Fractional Pipe|fractionalpipe.com|fractionalpipe_com,FAAS|Actuarial modelling · in development|faas|/faas/,Hoststand|Host stand app · in design|hoststand|/hoststand/" | split: "," %}
-    <div class="grid products">
-      {% for item in products %}
-        {% assign p = item | split: "|" %}
-        {% capture thumb_path %}/assets/img/projects/{{ p[2] }}/thumbnail.png{% endcapture %}
-        {% assign thumb = site.static_files | where: "path", thumb_path | first %}
-        <a class="card card-link{% if thumb %} has-thumb{% endif %}"
-           {% if p[3] %}href="{{ site.github.url }}{{ p[3] }}"{% else %}href="https://{{ p[1] }}" target="_blank" rel="noopener"{% endif %}
-           {% if thumb %}style="background-image: url('{{ thumb_path | relative_url }}')"{% endif %}>
-          <h3>{{ p[0] }}</h3>
-          <p class="domain">{{ p[1] }}{% unless p[3] %} <i class="fa fa-external-link" aria-hidden="true"></i>{% endunless %}</p>
-        </a>
-      {% endfor %}
-    </div>
-    <p class="products-note">We don't just build software and disappear. Every product above is one we've operated, maintained, and evolved. That's the difference between a development shop and a stewardship partner.</p>
-  </div>
-</section>
 
 <section class="section">
   <div class="wrap split">
@@ -236,6 +212,7 @@ layout: default
         <span class="text-link">Download PDF <i class="fa fa-download" aria-hidden="true"></i></span>
       </a>
     </div>
+    {% include guide-signup.html %}
   </div>
 </section>
 

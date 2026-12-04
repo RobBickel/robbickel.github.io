@@ -12,7 +12,7 @@ This policy explains what information Rob Bickel Agency ("we," "us") collects th
 
 ## Information we collect
 
-- **Information you give us.** When you email us or submit a LinkedIn Lead Gen Form, we receive the details you provide, such as your name, email address, company, job title, and message.
+- **Information you give us.** When you email us, use a form on this site (including signing up for new guides), or submit a LinkedIn Lead Gen Form, we receive the details you provide, such as your name, email address, company, job title, and message.
 - **Usage information.** Our website uses Google Analytics, the LinkedIn Insight Tag and the TraffikCo site tag, which use cookies and similar technologies to collect information such as pages visited, referring sites, device and browser type, and approximate location. The TraffikCo tag may also record some visits (what is on screen and how the pointer moves, with anything typed into forms hidden) so we can improve the site; it never records visitors whose browser sends Global Privacy Control.
 - **Anonymous measurement.** If you are in the EEA, the UK or Switzerland and haven't chosen yet, or if you opt out, we still count visits without storing anything on your device: the pages viewed, how far you scroll and where you click, counted with a one-way code made from the day, your IP address and your browser type that changes every day. We may use your IP address to identify the company network you visit from. Google Analytics may receive cookieless signals that don't identify you.
 
