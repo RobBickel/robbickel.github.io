@@ -29,7 +29,7 @@ from _data/courses/<id>.json, written by the course's build.py (titles and summa
       <p>The full lesson, the {{ page.exercise | default: "case exercise" }} and the knowledge check. The other {{ n | minus: 1 }} modules show their summaries.</p>
     </div>
     {% assign preview_key = site.course_preview_keys[c.id] %}
-    {% if preview_key %}
+    {% if preview_key and preview_key != "" %}
     <div class="course-preview" id="course-preview" data-key="{{ preview_key }}" data-course="{{ c.id }}" data-title="{{ c.short }}: Module 1 preview"></div>
     <p class="course-preview-alt">The preview runs the same course package your learners get, on a preview license. Your progress in it is saved in this browser only.</p>
     <script>
