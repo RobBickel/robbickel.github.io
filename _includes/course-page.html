@@ -2,8 +2,8 @@
 from _data/courses/<id>.json, written by the course's build.py (titles and summaries only, never lesson content). {% endcomment %}
 {% assign c = site.data.courses[page.course] %}
 {% assign n = c.modules | size %}
-{% capture subject %}{{ c.short | url_encode }}%20licence%20for%20our%20LMS{% endcapture %}
-{% capture body %}Organisation%3A%0D%0ALMS%20(e.g.%20Workday%20Learning)%3A%0D%0AApproximate%20number%20of%20learners%3A%0D%0AWhen%20you%27d%20like%20to%20start%3A%0D%0A{% endcapture %}
+{% capture subject %}{{ c.short | url_encode }}%20license%20for%20our%20LMS{% endcapture %}
+{% capture body %}Organization%3A%0D%0ALMS%20(e.g.%20Workday%20Learning)%3A%0D%0AApproximate%20number%20of%20learners%3A%0D%0AWhen%20you%27d%20like%20to%20start%3A%0D%0A{% endcapture %}
 {% capture mailto %}mailto:{{ site.data.settings.email }}?subject={{ subject }}&body={{ body }}{% endcapture %}
 
 <section class="hero">
@@ -13,11 +13,11 @@ from _data/courses/<id>.json, written by the course's build.py (titles and summa
     <p class="lede">{{ c.subtitle }}</p>
     <p class="lede">{{ page.pitch }}</p>
     <div class="actions">
-      <a class="btn btn-action" href="{{ mailto }}">Request a licence <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+      <a class="btn btn-action" href="{{ mailto }}">Request a license <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
       <a class="btn btn-ghost" href="#preview">Try Module 1</a>
       <a class="btn btn-ghost" href="#delivery">How it runs in your LMS</a>
     </div>
-    <p class="note">Licensed to organisations and delivered through your own learning system: Workday Learning, SAP SuccessFactors, Cornerstone, Docebo, Moodle, or any LMS that imports SCORM 2004 or SCORM 1.2.</p>
+    <p class="note">Licensed to organizations and delivered through your own learning system: Workday Learning, SAP SuccessFactors, Cornerstone, Docebo, Moodle, or any LMS that imports SCORM 2004 or SCORM 1.2.</p>
   </div>
 </section>
 
@@ -71,11 +71,11 @@ from _data/courses/<id>.json, written by the course's build.py (titles and summa
     <div class="section-head">
       <p class="eyebrow">For learning and IT teams</p>
       <h2>One package in your LMS. Every result in your LMS.</h2>
-      <p>You import a small SCORM package like any other course. Learners launch it from your LMS as usual; the course itself is served from our licence server for each signed-in learner, so the content is never copied out of your licence.</p>
+      <p>You import a small SCORM package like any other course. Learners launch it from your LMS as usual; the course itself is served from our license server for each signed-in learner, so the content is never copied out of your license.</p>
     </div>
     <ol class="steps steps-4">
-      <li><h3>Import</h3><p>We send a SCORM 2004 (4th edition) or SCORM 1.2 package made for your organisation. It holds no course content, so it's a few kilobytes.</p></li>
-      <li><h3>Launch</h3><p>When a learner opens it, the package checks your licence and their seat with licenses.robbickel.com and loads the course for that session only.</p></li>
+      <li><h3>Import</h3><p>We send a SCORM 2004 (4th edition) or SCORM 1.2 package made for your organization. It holds no course content, so it's a few kilobytes.</p></li>
+      <li><h3>Launch</h3><p>When a learner opens it, the package checks your license and their seat with licenses.robbickel.com and loads the course for that session only.</p></li>
       <li><h3>Learn</h3><p>Progress saves as they go. They can leave at any point and resume where they stopped, on any device your LMS supports.</p></li>
       <li><h3>Report</h3><p>Everything the course records goes to your LMS through the standard SCORM interface, so it appears in your usual learning reports.</p></li>
     </ol>
@@ -94,21 +94,22 @@ from _data/courses/<id>.json, written by the course's build.py (titles and summa
     <h3 class="course-subhead">Security and data</h3>
     <dl class="eng-table eng-table-tight">
       <div><dt>Locked to your LMS</dt><dd>Your package only launches from your LMS's web address. Course pages can only be displayed inside it, and each session's access expires within 12 hours.</dd></div>
-      <div><dt>Seats you can see</dt><dd>A seat is one learner for the licence term. Returning learners keep theirs; we can release a seat when someone leaves.</dd></div>
+      <div><dt>Seats you can see</dt><dd>A seat is one learner for the license term. Returning learners keep theirs; we can release a seat when someone leaves.</dd></div>
       <div><dt>What we keep</dt><dd>The learner id and name your LMS provides, their progress, scores, time and the answers recorded above, and the network address and country of each session. We use it to count seats and to send you the same report your LMS has. We don't use it for anything else.</dd></div>
       <div><dt>Network</dt><dd>Learners' browsers need to reach <code>licenses.robbickel.com</code> over HTTPS. No plug-ins, no third-party cookies.</dd></div>
     </dl>
   </div>
 </section>
 
-<section class="section section-alt" id="licence">
+<section class="section section-alt" id="license">
+  <span id="licence" aria-hidden="true"></span>{% comment %} older demo builds link to #licence {% endcomment %}
   <div class="wrap">
     <div class="cta-box">
       <div>
-        <h3>Licence it for your organisation.</h3>
-        <p>Licences cover a number of learners for a 12-month term and are invoiced against your purchase order. Tell us your LMS, roughly how many people will take the course and when you'd like to start, and we'll send an agreement and your package.</p>
+        <h3>License it for your organization.</h3>
+        <p>Licenses cover a number of learners for a 12-month term and are invoiced against your purchase order. Tell us your LMS, roughly how many people will take the course and when you'd like to start, and we'll send an agreement and your package.</p>
       </div>
-      <a class="btn" href="{{ mailto }}">Request a licence <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+      <a class="btn" href="{{ mailto }}">Request a license <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
     </div>
   </div>
 </section>
