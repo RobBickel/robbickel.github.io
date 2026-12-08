@@ -628,3 +628,19 @@ a:hover { color: var(--redline); }
   grid-template-columns: 1fr; gap: 40px;
   .shot img { background: #f4f5f7; border-radius: 6px; }
 }
+
+// ------------------------------------------------
+// Course pages (/courses/)
+
+.course-preview {
+  border: 2px solid var(--rule); background: #fff;
+  iframe { display: block; width: 100%; height: min(78vh, 760px); border: 0; }
+}
+.course-preview-alt { margin: 12px 0 0; font-size: .9rem; }
+.course-outcomes { margin: 0; padding-left: 1.2em; li { margin-bottom: .5em; } }
+.course-syllabus dt { display: flex; gap: 14px; align-items: baseline; }
+.course-num { font-family: var(--mono); font-size: .8rem; color: var(--redline); min-width: 1.6em; }
+.course-subhead { margin: 56px 0 8px; }
+.course-card { min-height: 0; justify-content: flex-start; h3 { margin: .2em 0 .4em; } }
+.course-card-more { margin-top: auto; font-family: var(--sans); font-weight: 600; color: var(--ink); }
+@media (max-width: 640px) { .course-preview iframe { height: 70vh; } }

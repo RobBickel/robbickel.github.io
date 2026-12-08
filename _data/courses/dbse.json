@@ -1,0 +1,85 @@
+{
+ "id": "dbse",
+ "slug": "databricks-for-staff-engineers",
+ "title": "Databricks for Staff Engineers: Architecture, Internals and Production Practice",
+ "short": "Databricks for Staff Engineers",
+ "code": "CS 486",
+ "credits": "12 modules · 36 hours",
+ "subtitle": "How Databricks really works, and how to build, govern and run production systems on it.",
+ "pass": 80,
+ "audience": "Staff and senior engineers, tech leads and architects who are new to Databricks, or who have used it without looking under the hood. You will lead design reviews and set standards for a team, so the course emphasizes judgment and trade-offs over memorizing menus.",
+ "outcomes": [
+  "Explain the lakehouse architecture, the Spark execution model and Delta Lake's transaction log well enough to debug from first principles.",
+  "Design table layouts, ingestion and streaming pipelines that are correct, idempotent and fast.",
+  "Govern data with Unity Catalog: environments, grants, fine-grained policies and lineage.",
+  "Run Databricks work as software: tested modules, bundles, CI/CD and service principals.",
+  "Control and attribute cost, and choose the right compute for each workload.",
+  "Produce a reviewable architecture design for a real migration."
+ ],
+ "modules": [
+  {
+   "id": 1,
+   "title": "The Lakehouse and the Databricks Platform",
+   "summary": "What Databricks actually is under the marketing: open files in your storage, a control plane that holds metadata and code, and compute you rent by the second."
+  },
+  {
+   "id": 2,
+   "title": "The Spark Execution Model",
+   "summary": "How DataFrame code becomes a plan, stages and tasks; why shuffles dominate cost; and how Catalyst, adaptive query execution and Photon change what you need to tune."
+  },
+  {
+   "id": 3,
+   "title": "Delta Lake Internals",
+   "summary": "How a transaction log over Parquet files delivers ACID commits, concurrency control, time travel and schema enforcement, and the operational knobs that follow from it."
+  },
+  {
+   "id": 4,
+   "title": "Data Layout and Performance",
+   "summary": "Files, statistics and clustering decide how much data a query reads. Liquid clustering, data skipping, predictive optimization and the small-files problem."
+  },
+  {
+   "id": 5,
+   "title": "Unity Catalog and Governance",
+   "summary": "One permission model for tables, files, functions and models: the object hierarchy, managed versus external storage, grants, row filters and column masks, lineage and audit."
+  },
+  {
+   "id": 6,
+   "title": "Ingestion: Getting Data In",
+   "summary": "Auto Loader for files, managed connectors for SaaS and databases, change data capture, and how to make ingestion idempotent and schema-change tolerant."
+  },
+  {
+   "id": 7,
+   "title": "Structured Streaming",
+   "summary": "The streaming model behind Auto Loader and pipelines: micro-batches, checkpoints, exactly-once delivery, idempotent sinks, watermarks and state."
+  },
+  {
+   "id": 8,
+   "title": "Declarative Pipelines and Orchestration",
+   "summary": "Lakeflow Spark Declarative Pipelines (formerly Delta Live Tables) for building tables declaratively with data-quality expectations, and Lakeflow Jobs for orchestrating everything else."
+  },
+  {
+   "id": 9,
+   "title": "Engineering Practice: Code, Tests and CI/CD",
+   "summary": "Treating Databricks work as software: Git folders, Declarative Automation Bundles (formerly Asset Bundles), environments and service principals, testable PySpark, and Databricks Connect."
+  },
+  {
+   "id": 10,
+   "title": "Compute and Cost",
+   "summary": "How Databricks bills, the compute options and their trade-offs, the settings that drive cost, and how to measure spend with system tables."
+  },
+  {
+   "id": 11,
+   "title": "Serving Data: SQL, BI and Sharing",
+   "summary": "SQL warehouses, reading query profiles, materialized views for BI, dashboards and natural-language analytics, and getting data to other systems with Delta Sharing and Lakehouse Federation."
+  },
+  {
+   "id": 12,
+   "title": "ML and AI on the Platform, and the Capstone",
+   "summary": "MLflow tracking and Unity Catalog model registry, batch and real-time serving, AI functions in SQL, and a capstone architecture design that brings the course together."
+  }
+ ],
+ "questions": {
+  "module": 96,
+  "final": 36
+ }
+}

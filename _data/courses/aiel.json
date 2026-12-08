@@ -1,0 +1,100 @@
+{
+ "id": "aiel",
+ "slug": "ai-for-enterprise-leaders",
+ "title": "AI for Enterprise Leaders: Making Intelligent Decisions",
+ "short": "AI for Enterprise Leaders",
+ "code": "CS 480",
+ "credits": "3 credits · 45 hours",
+ "subtitle": "A 15-week course for executives on understanding, governing and leading with artificial intelligence.",
+ "pass": 80,
+ "audience": "Executives, senior managers and board members in enterprises adopting AI, and the people who brief them. Prior technical background is not required.",
+ "outcomes": [
+  "Explain in plain language how modern AI systems, including large language models, work and fail.",
+  "Judge where AI fits a task, using evidence rather than vendor claims.",
+  "Make informed build, buy and partner decisions and estimate costs at the right order of magnitude.",
+  "Identify the major risks of AI and the controls, governance and regulations that address them.",
+  "Design pilots and evaluations that produce real answers.",
+  "Lead the organizational change AI requires and present a coherent AI strategy to a board."
+ ],
+ "modules": [
+  {
+   "id": 1,
+   "title": "What AI Is, and What It Isn't",
+   "summary": "A working vocabulary for AI, machine learning, deep learning and generative AI, and a history lesson in why each wave was oversold."
+  },
+  {
+   "id": 2,
+   "title": "How Machines Learn: The Concepts Behind the Curtain",
+   "summary": "Training, inference, generalization and drift, explained without math, plus the accuracy trap that sinks many business cases."
+  },
+  {
+   "id": 3,
+   "title": "Foundation Models and Large Language Models",
+   "summary": "How LLMs are built, why they hallucinate, what tokens and context windows mean for cost and capability, and how retrieval grounds them in your data."
+  },
+  {
+   "id": 4,
+   "title": "Task Fit: Where AI Works and Where It Doesn't",
+   "summary": "The jagged frontier, the evidence on productivity, and a practical matrix for deciding which tasks to automate, augment or leave alone."
+  },
+  {
+   "id": 5,
+   "title": "Data: The Strategic Asset, and the Usual Bottleneck",
+   "summary": "Why data readiness decides most AI projects, what quality and governance mean in practice, how strong data 'moats' really are, and the privacy rules that constrain use."
+  },
+  {
+   "id": 6,
+   "title": "Build, Buy, or Partner",
+   "summary": "The spectrum of options from switching on a SaaS feature to training your own model, and how to choose by control, cost, speed and differentiation."
+  },
+  {
+   "id": 7,
+   "title": "The Economics of AI",
+   "summary": "Why AI cost structures differ from traditional software, how to build an honest business case, and how to avoid pilot purgatory."
+  },
+  {
+   "id": 8,
+   "title": "Agents and Automation",
+   "summary": "From chatbots that answer to agents that act: levels of autonomy, why errors compound across steps, and how to design human oversight that actually works."
+  },
+  {
+   "id": 9,
+   "title": "AI Risk and Security",
+   "summary": "A practical risk taxonomy covering accuracy, security, legal, operational and reputational risk, with the controls that address each and a tabletop exercise."
+  },
+  {
+   "id": 10,
+   "title": "Governance and Regulation",
+   "summary": "The major frameworks and laws, including NIST AI RMF, ISO/IEC 42001 and the EU AI Act, and how to build an internal governance system that speeds good projects up."
+  },
+  {
+   "id": 11,
+   "title": "Responsible AI: Bias, Fairness and Transparency",
+   "summary": "Where bias comes from, why fairness definitions conflict, what explanations different stakeholders actually need, and how documentation and accountability make responsibility real."
+  },
+  {
+   "id": 12,
+   "title": "Evaluating AI Systems",
+   "summary": "Why public benchmarks and demos mislead, how to build your own evaluation set, how to design a pilot that produces a real answer, and what to monitor in production."
+  },
+  {
+   "id": 13,
+   "title": "Organization, Talent and Change",
+   "summary": "Operating models for AI, the roles you actually need, how to raise AI fluency across the workforce, and why adoption is the real bottleneck."
+  },
+  {
+   "id": 14,
+   "title": "Vendors and Contracts",
+   "summary": "How to cut through AI-washing, the due-diligence questions that matter, and the contract terms on data, IP, model changes and exit that protect you."
+  },
+  {
+   "id": 15,
+   "title": "AI Strategy and the Use-Case Portfolio (Capstone)",
+   "summary": "Bringing the course together: turning ambition into a portfolio of use cases, prioritizing it, sequencing a roadmap, setting metrics and kill criteria, and briefing the board."
+  }
+ ],
+ "questions": {
+  "module": 120,
+  "final": 45
+ }
+}
