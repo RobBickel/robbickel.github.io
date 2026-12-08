@@ -12,6 +12,9 @@ description: "Managed software services for the applications your business runs 
 author:      "Rob Bickel"
 url:         "https://robbickel.com"
 
+# Course previews are served by the licence server (module 1 only); see licenses_robbickel_com/README.md#courses
+courses_demo_base: "https://licenses.robbickel.com/c/demo"
+
 exclude: [README.md, LICENSE.md, Gemfile, Gemfile.lock, portfolio-jekyll-theme.gemspec, collateral, vendor, .claude]
 
 defaults:

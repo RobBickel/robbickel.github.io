@@ -1,0 +1,26 @@
+---
+layout: default
+title: "Courses for enterprise teams, delivered in your LMS"
+permalink: /courses/
+description: "Self-paced courses licensed to organisations and delivered through Workday Learning or any SCORM LMS, with full completion, score and question-level reporting."
+---
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Courses</p>
+    <h1>Courses for the decisions and systems your teams own.</h1>
+    <p class="lede">Self-paced, university-depth courses licensed to organisations and delivered through your own learning system, with completion, scores and every answer reported to it.</p>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="grid grid-2">
+      {% assign ids = "aiel,dbse" | split: "," %}{% for id in ids %}{% assign c = site.data.courses[id] %}
+      <a class="card card-link course-card" href="{{ site.github.url }}/courses/{{ c.slug }}/">
+        <p class="eyebrow">{{ c.code }} · {{ c.modules | size }} modules · {{ c.credits | split: "· " | last }}</p>
+        <h3>{{ c.short }}</h3>
+        <p>{{ c.subtitle }}</p>
+        <p class="course-card-more">Syllabus and Module 1 preview <i class="fa fa-arrow-right" aria-hidden="true"></i></p>
+      </a>{% endfor %}
+    </div>
+  </div>
+</section>
