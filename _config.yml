@@ -16,8 +16,8 @@ url:         "https://robbickel.com"
 courses_endpoint: "https://licenses.robbickel.com"
 # Public preview-license keys (preview licenses only serve Module 1; locked to robbickel.com). Empty = no preview shown.
 course_preview_keys:
-  aiel: ""
-  dbse: ""
+  aiel: "CRS-0QRG-QGVS-AHSX-5GPP-59HS-RDHV-0Q"
+  dbse: "CRS-5NHV-1S7V-VVHB-FEKJ-CWT5-V0Q9-4C"
 
 exclude: [README.md, LICENSE.md, Gemfile, Gemfile.lock, portfolio-jekyll-theme.gemspec, collateral, vendor, .claude]
 
