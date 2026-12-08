@@ -28,11 +28,27 @@ from _data/courses/<id>.json, written by the course's build.py (titles and summa
       <h2>Module 1, in the player your learners get.</h2>
       <p>The full lesson, the {{ page.exercise | default: "case exercise" }} and the knowledge check. The other {{ n | minus: 1 }} modules show their summaries.</p>
     </div>
-    <div class="course-preview">
-      <iframe src="{{ site.courses_demo_base }}/{{ c.id }}/index.html?rt=demo" title="{{ c.short }}: Module 1 preview" loading="lazy"
-              referrerpolicy="strict-origin" allow="clipboard-write"></iframe>
-    </div>
-    <p class="course-preview-alt"><a href="{{ site.courses_demo_base }}/{{ c.id }}/index.html?rt=demo" target="_blank" rel="noopener">Open the preview in its own window <i class="fa fa-external-link" aria-hidden="true"></i></a></p>
+    {% assign preview_key = site.course_preview_keys[c.id] %}
+    {% if preview_key %}
+    <div class="course-preview" id="course-preview" data-key="{{ preview_key }}" data-course="{{ c.id }}" data-title="{{ c.short }}: Module 1 preview"></div>
+    <p class="course-preview-alt">The preview runs the same course package your learners get, on a preview license. Your progress in it is saved in this browser only.</p>
+    <script>
+    /* Start the preview when it scrolls into view: the same proxy that runs in a customer's LMS, here without an LMS. */
+    (function () {
+      var el = document.getElementById('course-preview'), started = false;
+      function start() {
+        if (started) return; started = true;
+        window.RB_COURSE = { endpoint: '{{ site.courses_endpoint }}', key: el.dataset.key, course: el.dataset.course, title: el.dataset.title, standalone: true, mount: '#course-preview' };
+        var s = document.createElement('script'); s.src = '{{ site.courses_endpoint }}/c/proxy.js'; s.async = true; document.body.appendChild(s);
+      }
+      if (!('IntersectionObserver' in window)) return start();
+      var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); start(); } }, { rootMargin: '200px' });
+      io.observe(el);
+    }());
+    </script>
+    {% else %}
+    <p class="course-preview-alt">The Module 1 preview is being set up. <a href="{{ mailto }}">Ask for access</a> in the meantime.</p>
+    {% endif %}
   </div>
 </section>
 
