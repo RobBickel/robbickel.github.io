@@ -13,7 +13,11 @@ author:      "Rob Bickel"
 url:         "https://robbickel.com"
 
 # Course previews are served by the licence server (module 1 only); see licenses_robbickel_com/README.md#courses
-courses_demo_base: "https://licenses.robbickel.com/c/demo"
+courses_endpoint: "https://licenses.robbickel.com"
+# Public preview-license keys (preview licenses only serve Module 1; locked to robbickel.com). Empty = no preview shown.
+course_preview_keys:
+  aiel: ""
+  dbse: ""
 
 exclude: [README.md, LICENSE.md, Gemfile, Gemfile.lock, portfolio-jekyll-theme.gemspec, collateral, vendor, .claude]
 
