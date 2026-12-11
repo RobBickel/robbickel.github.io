@@ -2,6 +2,7 @@
 layout: page
 title: Software Development
 permalink: /services/software-development/
+book_tab: true
 description: Custom software that consolidates your portfolio — not another system to maintain. We build applications designed to replace complexity, not add to it.
 ---
 
