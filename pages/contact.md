@@ -20,7 +20,7 @@ permalink: /contact/
       if (qs) el.setAttribute('data-params', qs);
     })();
   </script>
-  <script src="https://traffikco.com/f/embed.js" async></script>
+  <script src="https://traffikco.com/f/embed.js?v=2" async></script>
 </section>
 
 ## Prefer to write it down?
