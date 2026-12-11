@@ -1,0 +1,8 @@
+{% comment %}
+  Fixed "Book a call" tab on the right edge, for the pages LinkedIn ads land on (home, persona landing pages, and any
+  page with book_tab: true). Opens the booking form on the contact page; carries the ad's UTMs (kept in sessionStorage).
+{% endcomment %}
+<a class="book-tab" href="{{ site.github.url }}/contact/#book" data-cta="book-tab">
+  <i class="fa fa-calendar" aria-hidden="true"></i>
+  <span>Book a 20-min call</span>
+</a>

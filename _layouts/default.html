@@ -26,6 +26,7 @@
       {{ content }}
     </main>
     {% include footer.html %}
+    {% if page.layout == 'home' or page.layout == 'landing' or page.book_tab %}{% include book-call-tab.html %}{% endif %}
 
     <script>
       document.getElementById('navToggle').addEventListener('click', function () {
@@ -248,7 +249,27 @@
         new IntersectionObserver(function (e) { formIn = e[0].isIntersecting || e[0].boundingClientRect.top < 0; update(); }).observe(form);
       })();
 
-      // CTA clicks, by placement (hero / inline / sticky), so we can see which ones pull people to the form.
+      // "Book a call" links carry the ad's UTMs to the contact page, so the booking is attributed to the ad.
+      (function () {
+        var qs = new URLSearchParams(utm).toString();
+        if (!qs) return;
+        document.querySelectorAll('a[href*="/contact/#book"]').forEach(function (a) {
+          a.href = a.href.replace('/contact/#book', '/contact/?' + qs + '#book');
+        });
+      })();
+
+      // Booking (TraffikCo scheduling embed on the contact page): the conversion. generate_lead is already a GA4 key
+      // event, so a booked call counts as a lead the same way a sent form does; book_call tells them apart.
+      document.addEventListener('traffikco:booked', function (e) {
+        if (!window.ga4Event) return;
+        var d = e.detail || {};
+        var params = { method: 'booking', meeting: d.slug || '(unknown)', duration: d.duration || null, page_path: location.pathname,
+          utm_source: utm.utm_source || '(none)', utm_campaign: utm.utm_campaign || '(none)', utm_content: utm.utm_content || '(none)' };
+        ga4Event('book_call', params);
+        ga4Event('generate_lead', params);
+      });
+
+      // CTA clicks, by placement (hero / inline / sticky / book-tab), so we can see which ones pull people to the form.
       document.querySelectorAll('[data-cta]').forEach(function (a) {
         a.addEventListener('click', function () {
           if (!window.ga4Event) return;
