@@ -671,5 +671,42 @@ a:hover { color: var(--redline); }
 // Contact page: the booking embed comes first.
 .book-call { scroll-margin-top: 90px; margin: 8px 0 40px; padding: 24px; background: var(--surface); border: 1px solid var(--line); }
 .book-call h2 { margin-top: 0; }
-.book-embed { margin-top: 12px; background: #fff; border: 1px solid var(--line); }
-.book-embed:empty { min-height: 520px; } /* holds the space until the booking frame mounts; then the frame sets its own height */
+// Booking: the site's own calendar on the TraffikCo scheduling link (assets/js/book-call.js). Ruled cells, ink selection.
+.booker { margin-top: 16px; font-family: var(--sans); }
+.booker-tz, .booker-label, .booker-month, .booker-day span { font-family: var(--mono); font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.booker-tz { margin: 0 0 14px; }
+.booker-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.booker-month { margin: 0; color: var(--ink); font-weight: 500; }
+.booker-nav { display: flex; gap: 6px; }
+.booker-nav button { width: 36px; height: 32px; font: inherit; font-size: 1rem; background: #fffdf8; color: var(--ink); border: 1px solid var(--field-line); cursor: pointer;
+  &:hover:not(:disabled) { border-color: var(--ink); } &:disabled { color: var(--line); border-color: var(--line); cursor: default; } }
+.booker-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; min-height: 120px; &[aria-busy] { opacity: .5; } }
+.booker-day { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 0; font: inherit; background: #fffdf8; color: var(--ink);
+  border: 1px solid var(--field-line); cursor: pointer;
+  strong { font-size: 1.05rem; font-weight: 600; color: inherit; }
+  &:hover:not(:disabled) { border-color: var(--ink); }
+  &:disabled { background: transparent; border-color: var(--line); color: var(--line); cursor: default; span { color: var(--line); } }
+  &[aria-pressed=true] { background: var(--ink); border-color: var(--ink); color: #fff; span { color: #fff; } } }
+.booker-times { margin-top: 18px; }
+.booker-dayname { margin: 0 0 6px; font-weight: 600; color: var(--ink); }
+.booker-label { margin: 12px 0 6px; }
+.booker-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 6px; }
+.booker-time { padding: .6em 0; font: inherit; font-size: .92rem; font-weight: 600; background: #fffdf8; color: var(--ink); border: 1px solid var(--field-line); cursor: pointer;
+  &:hover { background: var(--alt); } &[aria-pressed=true] { background: var(--ink); border-color: var(--ink); color: #fff; } }
+.booker-note { color: var(--ink-2); }
+.booker-form { position: relative; margin-top: 18px; padding: 20px; background: var(--bg); border: 1px solid var(--line); display: flex; flex-direction: column; gap: 12px;
+  label { display: flex; flex-direction: column; gap: 6px; font-size: .9rem; font-weight: 500; color: var(--ink); }
+  .optional { font-weight: 400; font-size: .85rem; color: var(--ink-2); }
+  input, textarea { font: inherit; font-size: 1rem; color: var(--ink); background: #fffdf8; border: 1px solid var(--field-line); border-radius: 0; padding: .65em .8em; width: 100%;
+    &:focus { outline: 2px solid var(--ink); outline-offset: 1px; border-color: var(--ink); } }
+  input { height: 46px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; @media (max-width: 560px) { grid-template-columns: 1fr; } }
+  .btn { align-self: flex-start; border-radius: 0; } .btn:disabled { opacity: .7; cursor: default; transform: none; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; } }
+.booker-chosen { margin: 0; padding-left: 10px; border-left: 3px solid var(--redline); font-weight: 600; color: var(--ink); }
+.booker-status { margin: 0; min-height: 1.4em; color: var(--ink); font-weight: 500; }
+.booker-done { margin-top: 18px; padding: 20px; border: 2px solid var(--rule); background: var(--bg); outline: none;
+  h3 { margin: 0 0 8px; } p:last-child { margin-bottom: 0; } }
+.booker-form[hidden], .booker-done[hidden] { display: none; }
+.booker.is-booked { .booker-head, .booker-days, .booker-times, .booker-form, .booker-tz { display: none; } }
+@media (max-width: 480px) { .booker-days { gap: 4px; } .booker-day strong { font-size: .95rem; } }
