@@ -671,4 +671,5 @@ a:hover { color: var(--redline); }
 // Contact page: the booking embed comes first.
 .book-call { scroll-margin-top: 90px; margin: 8px 0 40px; padding: 24px; background: var(--surface); border: 1px solid var(--line); }
 .book-call h2 { margin-top: 0; }
-.book-embed { margin-top: 12px; min-height: 520px; background: #fff; border: 1px solid var(--line); }
+.book-embed { margin-top: 12px; background: #fff; border: 1px solid var(--line); }
+.book-embed:empty { min-height: 520px; } /* holds the space until the booking frame mounts; then the frame sets its own height */
