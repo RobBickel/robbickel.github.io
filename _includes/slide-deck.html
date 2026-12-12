@@ -1,0 +1,63 @@
+{% comment %}
+  A slide deck on the page: an agenda slide, then one slide per step. Usage:
+    {% include slide-deck.html steps=site.data.audit_steps title="Software Portfolio Audit" subtitle="..." %}
+  Without JavaScript every slide shows, stacked. assets/js/deck.js turns it into one slide at a time with
+  previous/next, numbered tabs, arrow keys and swipe.
+{% endcomment %}
+{% assign steps = include.steps %}{% assign total = steps | size %}
+<section class="deck" data-deck aria-roledescription="carousel" aria-label="{{ include.title }}, step by step">
+  <div class="deck-bar">
+    <span class="deck-name">{{ include.title }}</span>
+    <span class="deck-count" aria-live="polite"><span class="deck-n">00</span> / {% if total < 10 %}0{% endif %}{{ total }}</span>
+  </div>
+
+  <div class="deck-slides">
+    <article class="slide slide-cover" aria-roledescription="slide" aria-label="Overview">
+      <div class="slide-meta"><span>Overview</span><span>{{ include.duration }}</span><span>Fixed scope</span></div>
+      <div class="slide-body">
+        <div class="slide-main">
+          <h3 class="slide-title">{{ include.headline }}</h3>
+          <p class="slide-lead">{{ include.subtitle }}</p>
+        </div>
+        <ol class="slide-agenda">
+          {% for s in steps %}
+          <li><button type="button" data-goto="{{ forloop.index }}"><span class="agenda-n">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span><span class="agenda-t">{{ s.title }}</span><span class="agenda-k">{{ s.kicker }}</span></button></li>
+          {% endfor %}
+        </ol>
+      </div>
+    </article>
+
+    {% for s in steps %}
+    <article class="slide" aria-roledescription="slide" aria-label="Step {{ forloop.index }} of {{ total }}: {{ s.title }}">
+      <div class="slide-meta"><span>Step {% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span><span>{{ s.kicker }}</span><span>{{ s.phase }}</span></div>
+      <div class="slide-body">
+        <div class="slide-main">
+          <h3 class="slide-title">{{ s.title }}</h3>
+          <p class="slide-lead">{{ s.lead }}</p>
+          <ul class="slide-points">
+            {% for p in s.points %}<li>{{ p }}</li>{% endfor %}
+          </ul>
+        </div>
+        <aside class="slide-out">
+          <p class="slide-out-label">You receive</p>
+          <ul>
+            {% for o in s.outputs %}<li>{{ o }}</li>{% endfor %}
+          </ul>
+        </aside>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+
+  <div class="deck-nav" hidden>
+    <button type="button" class="deck-prev" aria-label="Previous slide">{% include icon.html name="arrow-right" %}</button>
+    <ol class="deck-tabs">
+      <li><button type="button" data-goto="0" aria-label="Overview">00</button></li>
+      {% for s in steps %}
+      <li><button type="button" data-goto="{{ forloop.index }}" aria-label="Step {{ forloop.index }}: {{ s.title }}" title="{{ s.title }}">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</button></li>
+      {% endfor %}
+    </ol>
+    <button type="button" class="deck-next" aria-label="Next slide">{% include icon.html name="arrow-right" %}</button>
+  </div>
+</section>
+<script src="{{ site.github.url }}/assets/js/deck.js" defer></script>

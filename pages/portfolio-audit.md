@@ -2,94 +2,57 @@
 layout: page
 title: Software Portfolio Audit
 permalink: /portfolio-audit/
-description: A 30 to 45 day assessment that maps your software estate, finds the hidden costs and risks, and delivers a prioritized plan.
+description: A six-week, fixed-scope baseline of your software estate in enterprise architecture terms - capability map, application portfolio, heat map, target state, and a sequenced roadmap.
 ---
 
 # The Software Portfolio Audit
 
-Most companies don't have a software problem. They have a **visibility problem**.
+<p class="lead">A baseline capability architecture for companies that don't have an architecture department.</p>
 
-Somewhere between the third internal tool and the fifth "temporary" integration, nobody can say for sure what the company owns. You're paying for systems no one uses, maintaining code no one understands, and relying on the one person who knows how the billing integration works.
+Most mid-sized companies don't have a software problem. They have a visibility problem. Nobody can say with confidence which systems the business runs on, which capabilities each one serves, or what it would cost to lose one.
 
-The audit fixes that. In 30 to 45 days we deliver a complete inventory of your software estate: what exists, what it costs, what depends on it, and what to do next.
+In enterprise architecture terms, what's missing is a **baseline**: an accurate description of the current state that every later decision can be measured against. The audit builds that baseline using the TOGAF Architecture Development Method, scaled to a company of a few hundred people. It then sets out the target state and the roadmap between the two.
 
-## What you get
+{% include slide-deck.html steps=site.data.audit_steps title="Software Portfolio Audit" duration="Six weeks" headline="From an unmapped estate to a sequenced roadmap" subtitle="Eight steps across six weeks. Each one produces an artifact you keep, and each builds on the one before. Choose a step to go straight to it." %}
 
-### A complete inventory
+## What you receive
 
-Every application, script, automation, dashboard, and business-critical spreadsheet. For each one we document:
+| Artifact | The question it answers |
+|---|---|
+| **Business capability map** (Level 1 and 2) | What does the business do, in its own language? |
+| **Application portfolio catalog** | What do we run, what does it cost, and who owns it? |
+| **AI register** | Where is AI in real workflows, on whose accounts, touching what data? |
+| **Capability-to-application cross-reference** | Which components realize each capability, and where do they overlap? |
+| **Interface and dependency view** | How does data move, and where are the single points of failure? |
+| **Capability heat map** | Where are we most exposed, and where do we pay most for least? |
+| **Target portfolio and gap analysis** | What should each component become, and how far is that from today? |
+| **Architecture roadmap** | Which transitions come first, what do they cost, and who owns them? |
 
-- **What it does**, as intended and as actually used
-- **Who depends on it**: users, downstream systems, and business processes
-- **What it costs**: hosting, licences, maintenance hours, and opportunity cost
-- **Who maintains it**, if anyone
+Everything is yours. It's structured so that your own team, or any partner, can act on it.
 
-### A dependency map
+## The frameworks behind it
 
-We trace how your systems connect:
+- **TOGAF Standard, Architecture Development Method:** baseline, target, gap analysis, and migration planning, from the preliminary phase through Phase F.
+- **Business capability mapping,** as described in the TOGAF Series Guide on business capabilities: a stable model of what the business does, used as the anchor for every other view.
+- **The TIME model** (tolerate, invest, migrate, eliminate), as widely used in application portfolio management, to classify each component on business value and technical quality.
+- **NIST AI Risk Management Framework, Map function,** for the AI register: the context, dependencies, and ownership of each AI component.
 
-- Data flows between systems
-- Integration points and how they fail
-- Shared credentials and access patterns
-- Single points of failure
+You don't need an architecture team, a repository, or an EA tool to start.
 
-### A risk assessment
+## After the audit
 
-Some technical debt matters far more than the rest. We identify:
+The audit makes the next decisions clear. Carrying them out is a separate choice, and many companies mix these:
 
-- **Key-person dependencies**: systems that stop working when a specific person leaves
-- **Undocumented logic**: business rules that exist only in code
-- **Security exposure**: credentials in repositories, outdated dependencies, and missing access controls
-- **Compliance gaps**: what would fail an audit today
-
-### A prioritized plan
-
-Recommendations ranked by risk and return, not just a list of problems:
-
-- What to **keep**, because it works
-- What to **consolidate**, where several tools do one job
-- What to **rebuild**, where the core can't be fixed
-- What to **retire**, because no one needs it
-
-## How it works
-
-#### Weeks 1–2: Discovery
-
-We interview stakeholders, review whatever documentation exists, and get access to the systems. The goal is to see what's actually running, not just what's on the org chart.
-
-#### Weeks 2–4: Analysis
-
-We inventory the systems, trace dependencies, assess risk, and find the overlaps. This is where the map comes together.
-
-#### Weeks 4–6: Recommendations
-
-We develop recommendations, estimate costs, and rank them by impact. You get an executive brief for leadership and a detailed technical appendix.
-
-#### Readout
-
-We present the findings to your leadership team, answer questions, and agree next steps. You leave with a clear picture and a concrete plan.
-
-## What happens after
-
-You have three options:
-
-**Carry it out internally.** The audit and its documentation are yours, written so your own team can act on them.
-
-**Have us carry it out.** We consolidate systems, build replacements, retire what's no longer needed, and take over day-to-day ownership as [managed software services](/).
-
-**Wait.** You still know exactly what you're carrying and where the risk sits, which most companies can't say.
+1. **Execute internally.** The artifacts are written for handoff, and some transitions suit an internal team.
+2. **Bring us in for the transitions.** Consolidations, migrations, and retirements are [change management](/services/) work, each under its own statement of work and governed against the capability map.
+3. **Hand over ongoing ownership.** For the components that remain, [after-build ownership](/) keeps them monitored, patched, recoverable, and documented, at a service level matched to each capability's importance.
 
 ## Who it's for
 
-The audit is designed for organizations that have:
-
-- Built up internal tools over years without a plan for rationalizing them
-- Lost knowledge to turnover
-- Inherited systems through acquisitions or reorganizations
-- Grown faster than their documentation
-- Started asking what would happen if a particular person quit
-
-If you already have full visibility into your systems, you probably don't need it.
+- Companies that have built up internal tools and integrations over years without a plan for rationalizing them
+- Leadership facing a consolidation, renewal, acquisition, or exit decision without a reliable picture of the estate
+- Organizations that have lost key people, or inherited systems through acquisitions
+- Teams where AI tools have entered real workflows faster than anyone has recorded them
 
 ## Engagement terms
 

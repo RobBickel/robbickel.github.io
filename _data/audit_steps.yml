@@ -1,0 +1,112 @@
+# The Software Portfolio Audit, step by step. Rendered as a slide deck on /portfolio-audit/ (_includes/slide-deck.html).
+# Method as published in "Building the Map" (2026-11-11): discovery weeks 1-2, analysis 2-4, synthesis 4-6.
+# `phase` names the TOGAF ADM phase each step corresponds to, scaled to a mid-sized company.
+
+- kicker: Week 0–1
+  phase: Preliminary · Phase A
+  title: Frame the decisions
+  lead: Agree what the audit has to decide before anyone inventories anything.
+  points:
+    - Name the decisions leadership needs to make, such as consolidation, renewal, investment, or exit
+    - Set scope, stakeholders, and an architecture principle or two the recommendations must respect
+    - Agree how importance, performance, risk, and cost will be scored
+    - Open access to finance, identity, code, and cloud records
+  outputs:
+    - Statement of work and scope
+    - Stakeholder map
+    - Scoring criteria
+
+- kicker: Weeks 1–2
+  phase: Phase B · Business Architecture
+  title: Model the enterprise capabilities
+  lead: Describe what the business does, independent of the systems and teams that do it today.
+  points:
+    - Draft a Level 1 and Level 2 business capability map in the company's own language
+    - Validate each area with the people who run it
+    - Trace the value streams that matter most, such as order to cash or hire to retire, across the capabilities they use
+    - Rate each capability's strategic importance
+  outputs:
+    - Baseline business capability map
+    - Key value streams
+    - Capability importance ratings
+
+- kicker: Weeks 1–3
+  phase: Phase C · Application Architecture
+  title: Find what actually runs
+  lead: Build the inventory from evidence, not memory, and pay attention where sources disagree.
+  points:
+    - "Interview by capability, not by system: who does this, and with what?"
+    - Read twelve months of payables and card spend for every subscription, host, and API
+    - Pull single sign-on and admin consoles for what people actually log into
+    - Walk repositories, cloud accounts, domains, and DNS, plus automation platforms and API keys for AI
+  outputs:
+    - Application portfolio catalog
+    - AI register (model, vendor, data, owner, lifecycle)
+
+- kicker: Weeks 2–3
+  phase: Phase C–D · Applications & Technology
+  title: Map capabilities to components
+  lead: Connect every component to the capabilities it realizes, and trace how they depend on each other.
+  points:
+    - Cross-reference each application, integration, script, and AI component to its capabilities
+    - Flag capabilities realized by several overlapping components
+    - Trace integrations end to end, including shared credentials and scheduled jobs
+    - Mark single points of failure and unsupported platforms
+  outputs:
+    - Capability-to-application cross-reference
+    - Interface and dependency view
+
+- kicker: Weeks 3–4
+  phase: Assessment
+  title: Heat-map importance against performance
+  lead: Find where the business is most exposed, and where it pays most for least.
+  points:
+    - Rate how well each Level 2 capability is realized today, against its importance
+    - Assess each component for key-person concentration, undocumented logic, security, recoverability, and vendor support
+    - Allocate run cost to capabilities rather than to systems
+    - Highlight important but poorly served capabilities, and costly ones of low importance
+  outputs:
+    - Capability heat map
+    - Component risk register
+    - Cost by capability
+
+- kicker: Weeks 4–5
+  phase: Phase E · Opportunities & Solutions
+  title: Define the target portfolio
+  lead: Decide what each component should become, then measure the gap from today.
+  points:
+    - Classify components on business value and technical quality using the TIME model, then read the results capability by capability
+    - Decide what to keep, invest in, consolidate, migrate, rebuild, or retire, with the reason for each
+    - Set the ownership model and service level for what remains
+    - Run gap analysis from the baseline to the target
+  outputs:
+    - Target portfolio
+    - Gap analysis
+    - Recommendation per component
+
+- kicker: Weeks 5–6
+  phase: Phase F · Migration Planning
+  title: Sequence the roadmap
+  lead: Turn recommendations into transitions that can be scoped, funded, and run independently.
+  points:
+    - Group the changes into work packages, such as merging two scheduling tools or retiring an unused portal
+    - Order them by risk reduction, return, and dependency
+    - Estimate the effort for each, and the savings from retiring what it replaces
+    - Name the owner of each transition and of what it leaves behind
+  outputs:
+    - Architecture roadmap
+    - Transition work packages with estimates
+
+- kicker: Week 6
+  phase: Into Phases G–H · Governance
+  title: Read out and hand over
+  lead: Leadership agrees the priorities, and the governance for carrying them out.
+  points:
+    - Walk leadership through the findings and roadmap in a working session
+    - Agree priorities, owners, and the first transitions
+    - "Choose how to execute: internally, with us as the change partner, or a mix"
+    - Every artifact is yours, structured so any team can act on it
+  outputs:
+    - Executive brief
+    - Technical appendix
+    - All models and data, in your hands
