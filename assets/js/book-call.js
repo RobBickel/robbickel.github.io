@@ -14,7 +14,14 @@
   var prevBtn = $('.booker-prev'), nextBtn = $('.booker-next');
   var WINDOW = 14, from = today(), firstFrom = from, slots = {}, selectedDay = null, selected = null, more = false;
 
-  $('.booker-tz').textContent = 'Times shown in ' + tz.replace(/_/g, ' ');
+  // "Central", "Eastern", "Pacific"… from the visitor's zone; falls back to the IANA name.
+  var zoneName = tz.replace(/_/g, ' ');
+  try {
+    var part = new Intl.DateTimeFormat('en-US', { timeZone: tz, timeZoneName: 'longGeneric' }).formatToParts(new Date())
+      .filter(function (x) { return x.type === 'timeZoneName'; })[0];
+    if (part) zoneName = part.value.replace(/ Time$/, '');
+  } catch (e) {}
+  $('.booker-tz').textContent = 'Times shown in ' + zoneName;
 
   function fmt(d, opts) { return new Intl.DateTimeFormat('en-US', Object.assign({ timeZone: tz }, opts)).format(d); }
   function dayKey(d) { return new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' }).format(d); }
