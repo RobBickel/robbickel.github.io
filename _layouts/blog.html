@@ -15,7 +15,7 @@ layout: default
         <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
         <h2>{{ post.title }}</h2>
         <p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 40 }}</p>
-        <span class="text-link">Read more <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
+        <span class="text-link">Read more {% include icon.html name="arrow-right" %}</span>
       </a>
     {% endfor %}
   </div>
