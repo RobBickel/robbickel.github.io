@@ -13,7 +13,7 @@ from _data/courses/<id>.json, written by the course's build.py (titles and summa
     <p class="lede">{{ c.subtitle }}</p>
     <p class="lede">{{ page.pitch }}</p>
     <div class="actions">
-      <a class="btn btn-action" href="{{ mailto }}">Request a license <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+      <a class="btn btn-action" href="{{ mailto }}">Request a license {% include icon.html name="arrow-right" %}</a>
       <a class="btn btn-ghost" href="#preview">Try Module 1</a>
       <a class="btn btn-ghost" href="#delivery">How it runs in your LMS</a>
     </div>
@@ -125,7 +125,7 @@ from _data/courses/<id>.json, written by the course's build.py (titles and summa
         <h3>License it for your organization.</h3>
         <p>Licenses cover a number of learners for a 12-month term and are invoiced against your purchase order. Tell us your LMS, roughly how many people will take the course and when you'd like to start, and we'll send an agreement and your package.</p>
       </div>
-      <a class="btn" href="{{ mailto }}">Request a license <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+      <a class="btn" href="{{ mailto }}">Request a license {% include icon.html name="arrow-right" %}</a>
     </div>
   </div>
 </section>

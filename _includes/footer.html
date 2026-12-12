@@ -22,7 +22,7 @@
     </nav>
     <div class="social">
       {% for item in s.social %}
-        <a href="{{ item.link }}" target="_blank" rel="noopener" aria-label="{{ item.icon }}"><i class="fa fa-{{ item.icon }}" aria-hidden="true"></i></a>
+        <a href="{{ item.link }}" target="_blank" rel="noopener" aria-label="{{ item.icon }}">{% include icon.html name=item.icon %}</a>
       {% endfor %}
     </div>
   </div>

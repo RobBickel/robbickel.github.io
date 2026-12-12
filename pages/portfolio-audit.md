@@ -2,113 +2,99 @@
 layout: page
 title: Software Portfolio Audit
 permalink: /portfolio-audit/
-description: A 30-45 day assessment that maps your software estate, identifies hidden costs, and delivers a prioritized action plan. No more software sprawl.
+description: A 30 to 45 day assessment that maps your software estate, finds the hidden costs and risks, and delivers a prioritized plan.
 ---
 
 # The Software Portfolio Audit
 
 Most companies don't have a software problem. They have a **visibility problem**.
 
-Somewhere between the third internal tool and the fifth "temporary" integration, you lost track of what you actually own. Now you're paying for systems no one uses, maintaining code no one understands, and hoping the one person who knows how the billing integration works doesn't quit.
+Somewhere between the third internal tool and the fifth "temporary" integration, nobody can say for sure what the company owns. You're paying for systems no one uses, maintaining code no one understands, and relying on the one person who knows how the billing integration works.
 
-The Software Portfolio Audit fixes that. In 30-45 days, we deliver a complete inventory of your software estate — what exists, what it costs, what depends on it, and what to do next.
+The audit fixes that. In 30 to 45 days we deliver a complete inventory of your software estate: what exists, what it costs, what depends on it, and what to do next.
 
----
+## What you get
 
-## What You Get
+### A complete inventory
 
-### A Complete Inventory
+Every application, script, automation, dashboard, and business-critical spreadsheet. For each one we document:
 
-Every application, script, automation, dashboard, and spreadsheet-with-delusions-of-grandeur. We document:
+- **What it does**, as intended and as actually used
+- **Who depends on it**: users, downstream systems, and business processes
+- **What it costs**: hosting, licences, maintenance hours, and opportunity cost
+- **Who maintains it**, if anyone
 
-- **What it does** (stated purpose vs. actual usage)
-- **Who depends on it** (users, downstream systems, business processes)
-- **What it costs** (hosting, licensing, maintenance hours, opportunity cost)
-- **Who maintains it** (or doesn't)
+### A dependency map
 
-### A Dependency Map
-
-Systems don't exist in isolation. We trace the connections:
+We trace how your systems connect:
 
 - Data flows between systems
-- Integration points and failure modes
+- Integration points and how they fail
 - Shared credentials and access patterns
 - Single points of failure
 
-### A Risk Assessment
+### A risk assessment
 
-Not all technical debt is created equal. We identify:
+Some technical debt matters far more than the rest. We identify:
 
-- **Key-person dependencies** — systems that stop working when specific people leave
-- **Undocumented logic** — business rules buried in code no one reads
-- **Security exposure** — credentials in repos, outdated dependencies, missing access controls
-- **Compliance gaps** — what would fail an audit tomorrow
+- **Key-person dependencies**: systems that stop working when a specific person leaves
+- **Undocumented logic**: business rules that exist only in code
+- **Security exposure**: credentials in repositories, outdated dependencies, and missing access controls
+- **Compliance gaps**: what would fail an audit today
 
-### A Prioritized Action Plan
+### A prioritized plan
 
-We don't just hand you a list of problems. We deliver recommendations ranked by ROI and risk:
+Recommendations ranked by risk and return, not just a list of problems:
 
-- What to **keep** (it's working, leave it alone)
-- What to **consolidate** (three tools doing one job)
-- What to **rebuild** (the core is rotten)
-- What to **retire** (no one will miss it)
+- What to **keep**, because it works
+- What to **consolidate**, where several tools do one job
+- What to **rebuild**, where the core can't be fixed
+- What to **retire**, because no one needs it
 
----
+## How it works
 
-## How It Works
+#### Weeks 1–2: Discovery
 
-#### Week 1-2: Discovery
+We interview stakeholders, review whatever documentation exists, and get access to the systems. The goal is to see what's actually running, not just what's on the org chart.
 
-We interview stakeholders, review documentation (what exists of it), and gain access to systems. We're looking for the full picture — not just what's in your org chart, but what's actually running.
+#### Weeks 2–4: Analysis
 
-#### Week 2-4: Analysis
+We inventory the systems, trace dependencies, assess risk, and find the overlaps. This is where the map comes together.
 
-We inventory systems, trace dependencies, assess risk, and identify redundancies. This is where the map comes together.
+#### Weeks 4–6: Recommendations
 
-#### Week 4-6: Synthesis
+We develop recommendations, estimate costs, and rank them by impact. You get an executive brief for leadership and a detailed technical appendix.
 
-We develop recommendations, estimate costs, and prioritize by impact. The output is an executive brief you can present to leadership, plus a detailed technical appendix.
+#### Readout
 
-#### Delivery: Executive Readout
+We present the findings to your leadership team, answer questions, and agree next steps. You leave with a clear picture and a concrete plan.
 
-We present findings to your leadership team, answer questions, and discuss next steps. You walk away with a clear picture and a concrete plan.
+## What happens after
 
----
+You have three options:
 
-## What Happens After
+**Carry it out internally.** The audit and its documentation are yours, written so your own team can act on them.
 
-You have options:
+**Have us carry it out.** We consolidate systems, build replacements, retire what's no longer needed, and take over day-to-day ownership as [managed software services](/).
 
-**Execute internally.** Take the audit and run with it. The documentation is yours; we've structured it for handoff.
+**Wait.** You still know exactly what you're carrying and where the risk sits, which most companies can't say.
 
-**Engage us to execute.** We consolidate systems, build replacements, retire deadweight, and take over day-to-day ownership as [managed software services](/).
+## Who it's for
 
-**Do nothing.** At minimum, you now know what you're carrying. That's more than most companies can say.
+The audit is designed for organizations that have:
 
----
+- Built up internal tools over years without a plan for rationalizing them
+- Lost knowledge to turnover
+- Inherited systems through acquisitions or reorganizations
+- Grown faster than their documentation
+- Started asking what would happen if a particular person quit
 
-## Who This Is For
+If you already have full visibility into your systems, you probably don't need it.
 
-The Software Portfolio Audit is designed for organizations that have:
+## Engagement terms
 
-- Accumulated internal tools over years without a rationalization strategy
-- Experienced turnover that took institutional knowledge with it
-- Inherited systems through acquisitions or reorgs
-- Grown faster than their documentation practices
-- Started asking "what would happen if this person quit?"
+The audit is a fixed-scope engagement under its own statement of work. If you continue into managed services, that statement of work sits under one enterprise service agreement with everything that follows, so there's no second procurement cycle.
 
-If you're already running lean with full visibility into your systems, you probably don't need this. But if you're reading this page, that's probably not your situation.
-
----
-
-## Engagement Terms
-
-The audit is a fixed-scope engagement delivered under a statement of work. If you continue into managed services, that statement of work sits under a single enterprise service agreement alongside everything that follows, so there's no second procurement cycle.
-
-Scope is set after an initial conversation about the size and shape of your environment. Billing is invoiced, purchase-order friendly, and itemized.
-
----
-
-## Start With Clarity
+Scope is set after a first conversation about the size and shape of your environment. Billing is invoiced, purchase-order friendly, and itemized.
 
 {% include contact-form.html service="Software Portfolio Audit" %}

@@ -48,6 +48,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 img { max-width: 100%; height: auto; }
+svg.icon { display: inline-block; width: 1em; height: 1em; vertical-align: -0.125em; flex: none; }
 a { color: var(--accent); }
 a:hover { color: var(--accent-hover); }
 h1, h2, h3, h4 { color: var(--ink); font-family: var(--display); line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 .5em; }
@@ -234,7 +235,7 @@ p { margin: 0 0 1em; }
 
 .features {
   gap: 36px 28px;
-  i { color: var(--accent); font-size: 1.3rem; margin-bottom: 12px; }
+  .icon { color: var(--accent); font-size: 1.3rem; margin-bottom: 12px; }
   h3 { font-size: 1.02rem; }
   p { font-size: .95rem; margin: 0; }
 }
@@ -566,7 +567,7 @@ a:hover { color: var(--redline); }
 
 // Numbers and markers.
 .step-num { font-family: var(--mono); font-weight: 500; font-size: .9rem; color: var(--redline); letter-spacing: .08em; }
-.path-icon, .features > div > i, .features > i { display: none; }
+.path-icon, .features > div > .icon, .features > .icon { display: none; }
 .eng-paths > div { border-top: 2px solid var(--rule); }
 .checklist li::before, .cta-box .cta-points li::before {
   content: ''; width: 8px; height: 8px; background: var(--ink); top: 1.05em; left: 6px;
@@ -663,13 +664,13 @@ a:hover { color: var(--redline); }
   padding: 18px 11px; background: var(--action); color: #fff; text-decoration: none;
   font-family: var(--sans); font-weight: 600; font-size: .92rem; letter-spacing: .01em;
   border: 2px solid var(--ink); border-right: 0; box-shadow: -3px 3px 0 var(--ink);
-  .fa { transform: rotate(90deg); }
+  .icon { transform: rotate(90deg); }
   &:hover, &:focus-visible { background: var(--action-hover); color: #fff; }
   &:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
   @media (max-width: 720px) {
     top: auto; bottom: 84px; right: 12px; transform: none; writing-mode: horizontal-tb;
     padding: 10px 14px; border-right: 2px solid var(--ink); box-shadow: 3px 3px 0 var(--ink);
-    .fa { transform: none; }
+    .icon { transform: none; }
   }
   @media print { display: none; }
 }

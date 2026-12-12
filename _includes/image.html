@@ -4,9 +4,9 @@
     <div class="overlay">
       <div class="text">
         {% if include.text %}
-          {{ include.text }} <i class="fa fa-arrow-right" aria-hidden="true"></i>
+          {{ include.text }} {% include icon.html name="arrow-right" %}
         {% else %}
-          View Demo <i class="fa fa-arrow-right" aria-hidden="true"></i>
+          View Demo {% include icon.html name="arrow-right" %}
         {% endif %}
       </div>
     </div>

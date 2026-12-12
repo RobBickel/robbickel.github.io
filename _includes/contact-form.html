@@ -107,7 +107,7 @@
         <label><input type="radio" name="timeline" value="Just exploring"><span>Just exploring</span></label>
       </div>
 
-      <button type="button" class="btn intake-next">Next <i class="fa fa-arrow-right" aria-hidden="true"></i></button>
+      <button type="button" class="btn intake-next">Next {% include icon.html name="arrow-right" %}</button>
     </fieldset>
 
     <fieldset class="intake-step" data-step="2">
@@ -140,7 +140,7 @@
       <label><span>Anything else I should know? <span class="optional">optional</span></span><textarea name="message" rows="3" placeholder="{% if include.variant == 'hardware' %}e.g. A cellular tracker for our fleet, about 2,000 units, with a pilot planned next year.{% else %}e.g. Our billing integration was built by a contractor in 2019 and nobody can change it.{% endif %}"></textarea></label>
       <div class="intake-actions">
         <button type="button" class="intake-back">← Back</button>
-        <button type="submit" class="btn">Send <i class="fa fa-paper-plane" aria-hidden="true"></i></button>
+        <button type="submit" class="btn">Send {% include icon.html name="paper-plane" %}</button>
       </div>
     </fieldset>
 
@@ -154,7 +154,7 @@
     <p>Send a short note about the systems your business depends on and what's prompting the question. I read and answer every message personally.</p>
   </div>
   <a class="btn" href="{{ mailto }}">
-    Email us <i class="fa fa-arrow-right" aria-hidden="true"></i>
+    Email us {% include icon.html name="arrow-right" %}
   </a>
 </div>
 {% endif %}

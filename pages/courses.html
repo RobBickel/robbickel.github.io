@@ -19,7 +19,7 @@ description: "Self-paced courses licensed to organizations and delivered through
         <p class="eyebrow">{{ c.code }} · {{ c.modules | size }} modules · {{ c.credits | split: "· " | last }}</p>
         <h3>{{ c.short }}</h3>
         <p>{{ c.subtitle }}</p>
-        <p class="course-card-more">Syllabus and Module 1 preview <i class="fa fa-arrow-right" aria-hidden="true"></i></p>
+        <p class="course-card-more">Syllabus and Module 1 preview {% include icon.html name="arrow-right" %}</p>
       </a>{% endfor %}
     </div>
   </div>
