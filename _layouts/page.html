@@ -2,6 +2,6 @@
 layout: default
 ---
 
-<article class="wrap prose prose-wide">
+<article class="wrap prose prose-wide{% if page.full_measure %} prose-full{% endif %}">
   {{ content }}
 </article>

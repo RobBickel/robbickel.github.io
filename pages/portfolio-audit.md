@@ -2,7 +2,8 @@
 layout: page
 title: Software Portfolio Audit
 permalink: /portfolio-audit/
-description: A six-week, fixed-scope baseline of your software estate in enterprise architecture terms - capability map, application portfolio, heat map, target state, and a sequenced roadmap.
+full_measure: true
+description: "A six-week, fixed-scope baseline of your software estate in enterprise architecture terms: capability map, application portfolio, heat map, target state, and a sequenced roadmap."
 ---
 
 # The Software Portfolio Audit
