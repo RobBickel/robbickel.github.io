@@ -372,6 +372,15 @@ p { margin: 0 0 1em; }
   max-width: var(--wrap);
   > p, > ul, > ol, > blockquote, > dl { max-width: 46em; }
 }
+// Pages with `full_measure: true` (e.g. the audit, whose slide deck spans the page): text runs the full width too,
+// set a touch larger so the long lines stay readable.
+.prose.prose-full {
+  > p, > ul, > ol, > blockquote, > dl { max-width: none; }
+  > p, > ul, > ol { font-size: 1.08rem; }
+  > p.lead { font-size: 1.25rem; }
+  table { display: table; }
+  @media (max-width: 640px) { table { display: block; } }
+}
 
 .services-grid {
   display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin: 32px 0;
@@ -762,11 +771,11 @@ a:hover { color: var(--redline); }
 .deck.is-ready .slide.is-active { visibility: visible; }
 .deck:not(.is-ready) .slide + .slide { border-top: 2px solid var(--rule); }
 .slide {
-  display: flex; flex-direction: column; padding: 30px 34px 34px; min-height: 440px; outline: none;
-  @media (max-width: 640px) { padding: 22px 20px 26px; min-height: 0; }
+  display: flex; flex-direction: column; padding: 26px 34px 28px; outline: none;
+  @media (max-width: 640px) { padding: 22px 20px 24px; }
 }
 .slide-meta {
-  display: flex; flex-wrap: wrap; gap: 6px 22px; margin-bottom: 22px;
+  display: flex; flex-wrap: wrap; gap: 6px 22px; margin-bottom: 18px;
   font-family: var(--mono); font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
   span:first-child { color: var(--redline); }
 }
