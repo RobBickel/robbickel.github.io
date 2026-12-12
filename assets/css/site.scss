@@ -365,6 +365,12 @@ p { margin: 0 0 1em; }
   .lead { font-size: 1.2rem; }
   .cta-box { margin-top: 24px; }
 }
+// Standard pages (layout: page) match the header's width; running text keeps a readable measure.
+// Blog posts stay on the narrow .prose column.
+.prose.prose-wide {
+  max-width: var(--wrap);
+  > p, > ul, > ol, > blockquote, > dl { max-width: 46em; }
+}
 
 .services-grid {
   display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin: 32px 0;
