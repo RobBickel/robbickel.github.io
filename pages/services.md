@@ -7,65 +7,77 @@ description: Portfolio audits, after-build ownership, change management, and bre
 
 # Services
 
-Most companies we talk to have the same problem: more systems than anyone can keep track of, and the person who understood how they fit together has moved on. These are the ways we take that problem off your hands. The first four are the core of our managed software services.
+Most companies we talk to have the same problem: more systems than anyone can keep track of, and the person who understood how they fit together has moved on. Our managed software services take that problem off your hands, and the specialist work below supports them.
 
-<div class="services-grid">
+<p class="eyebrow">Managed software services</p>
 
-<div class="service-card">
+<div class="services-core">
+
+<div class="service-core">
+<span class="service-num">01</span>
 <h3><a href="/portfolio-audit/">Portfolio audit</a></h3>
 <p>A fixed-scope, 30 to 45 day assessment of every system you run, what it costs, what it risks, and what to do next.</p>
 <a href="/portfolio-audit/" class="service-link">Learn more {% include icon.html name="arrow-right" %}</a>
 </div>
 
-<div class="service-card">
+<div class="service-core">
+<span class="service-num">02</span>
 <h3><a href="/contact/">After-build ownership</a></h3>
 <p>Once the build is done, we own what comes next: monitoring, patching, tested recovery, documentation, and access held in your company's name, at a service level matched to each system's importance.</p>
 <a href="/contact/" class="service-link">Talk about ownership {% include icon.html name="arrow-right" %}</a>
 </div>
 
-<div class="service-card">
+<div class="service-core">
+<span class="service-num">03</span>
 <h3><a href="/contact/">Change management</a></h3>
 <p>Every change is assessed, tested, released, and recorded, from small enhancements to migrations and retirements, so the business keeps moving without added risk.</p>
 <a href="/contact/" class="service-link">Talk about change {% include icon.html name="arrow-right" %}</a>
 </div>
 
-<div class="service-card">
+<div class="service-core">
+<span class="service-num">04</span>
 <h3><a href="/contact/">Break-fix</a></h3>
 <p>Something critical has failed and the people who built it are gone. I step in with senior judgment: stabilize it, find the real cause, make the smallest safe fix, and leave it documented.</p>
 <a href="/contact/" class="service-link">Get urgent help {% include icon.html name="arrow-right" %}</a>
 </div>
 
-<div class="service-card">
+</div>
+
+<p class="eyebrow">Also available</p>
+
+<div class="services-more">
+
+<div class="service-more">
 <h3><a href="/embedded-engineering/">Hardware and embedded engineering</a></h3>
 <p>Non-recurring engineering for wireless and IoT devices, GPS trackers, radar, flight systems, and avionics sensors, from RF and PCB through firmware, FPGA, and certification support.</p>
 <a href="/embedded-engineering/" class="service-link">Learn more {% include icon.html name="arrow-right" %}</a>
 </div>
 
-<div class="service-card">
+<div class="service-more">
 <h3><a href="/services/portfolio-management/">Portfolio management</a></h3>
 <p>Audit, consolidate, and rationalize your software estate. We map what you have, identify what's costing you money, and recommend what to keep, retire, or rebuild.</p>
 <a href="/services/portfolio-management/" class="service-link">Learn more {% include icon.html name="arrow-right" %}</a>
 </div>
 
-<div class="service-card">
+<div class="service-more">
 <h3><a href="/services/software-development/">Software development</a></h3>
 <p>Custom applications built to consolidate your portfolio, not add to it. We extend what works instead of creating new dependencies.</p>
 <a href="/services/software-development/" class="service-link">Learn more {% include icon.html name="arrow-right" %}</a>
 </div>
 
-<div class="service-card">
+<div class="service-more">
 <h3><a href="/services/consulting/">Technical advisory</a></h3>
 <p>Fractional CTO services, due diligence for acquisitions, and architecture reviews. Objective technical guidance without the overhead of a full-time executive.</p>
 <a href="/services/consulting/" class="service-link">Learn more {% include icon.html name="arrow-right" %}</a>
 </div>
 
-<div class="service-card">
+<div class="service-more">
 <h3><a href="/services/security-scanning/">Security and compliance</a></h3>
 <p>Repository scanning, secrets detection, and vulnerability assessment. We find what's exposed before an attacker does.</p>
 <a href="/services/security-scanning/" class="service-link">Learn more {% include icon.html name="arrow-right" %}</a>
 </div>
 
-<div class="service-card">
+<div class="service-more">
 <h3><a href="/services/marketing/">Go-to-market</a></h3>
 <p>Positioning, campaigns, and the CRM, account-based marketing, and analytics behind them, delivered through TraffikCo, our go-to-market platform and team.</p>
 <a href="/services/marketing/" class="service-link">Visit TraffikCo {% include icon.html name="arrow-right" %}</a>
