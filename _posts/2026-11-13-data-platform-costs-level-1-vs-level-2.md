@@ -1,7 +1,7 @@
 ---
 title: "Level 1 vs Level 2 Data Platform Costs: What You Pay the Vendor, and What You Pay to Run It"
 date: 2026-11-13 09:00:00 -0600
-description: "Two ways to count what a data platform costs, worked through with published list prices and salary data, and a way to decide whether the platform fits your data size."
+description: "Two ways to count what a data platform costs, worked through with published list prices and fully loaded labor costs, and a way to decide whether the platform fits your data size."
 image: /assets/img/blog/data-platform-costs-level-1-vs-level-2.png
 ---
 
@@ -29,9 +29,16 @@ The licensing detail that changes the math is Power BI. On capacities smaller th
 
 ## Level 2: the team that runs it
 
-Level 2 is harder to see because it is spread across salaries, not invoices. It is also where most of the money goes.
+Level 2 is harder to see because it is spread across payroll, not invoices. It is also where most of the money goes.
 
-The US Bureau of Labor Statistics puts the median annual wage for database architects at $135,980 and for database administrators at $104,620 (May 2024). Wages are not the whole cost of an employee. In June 2026, wages and salaries were 70.0 percent of private-industry employer compensation costs, with benefits making up the other 30.0 percent. Dividing by 0.70 gives a reasonable fully loaded estimate: about $194,000 a year for a database architect at the median, and about $149,000 for a database administrator.
+Every labor figure in this piece is a fully loaded employer cost: what a role costs you to employ, not the salary on the offer letter. The starting point is the US Bureau of Labor Statistics wage data for May 2025. Database architects earned a median of $139,500, and the top 10 percent earned more than $204,000. Database administrators earned a median of $104,620, and the top 10 percent more than $163,320. Wages are only part of what an employer pays. For management and professional occupations, wages and salaries were 67.4 percent of employer compensation costs in June 2026, with paid leave, insurance, retirement, and payroll taxes making up the rest. Dividing by 0.674 gives the fully loaded cost:
+
+| Role | Fully loaded, median | Fully loaded, top 10 percent |
+|---|---|---|
+| Database architect | about $207,000 a year | about $303,000 a year |
+| Database administrator | about $155,000 a year | about $242,000 a year |
+
+The median is a typical hire. Someone who can own a production Fabric, Snowflake, or Databricks platform without supervision is usually closer to the top of the range. Don't discount these figures for a lower-cost city, either. People with these skills are few, and they can work remotely for employers anywhere, so a St. Louis company competes with the national market. In our experience, St. Louis offers for these roles land within about 5 percent of the top of that market, far closer than regional wage tables for the overall workforce would suggest. Even these figures leave out recruiting fees, the months before a new hire is productive, and cover for vacations and departures.
 
 Here is the work Level 2 pays for, regardless of platform:
 
@@ -44,21 +51,21 @@ Here is the work Level 2 pays for, regardless of platform:
 
 ## Two worked examples
 
-The following examples use the list prices and salary figures above. The staffing levels are illustrative assumptions, not benchmarks. Replace them with your own.
+The following examples use the list prices and fully loaded labor costs above. The staffing levels are illustrative assumptions, not benchmarks. Replace them with your own.
 
 **A smaller estate.** A company reports on a few hundred gigabytes from five or six source systems, refreshed a few times a day, read by about 40 people. It runs Fabric on a reserved F2.
 
 - Level 1: F2 reserved at about $156 a month, plus 40 Power BI Pro licenses at $14, comes to roughly $8,600 a year.
-- Level 2: assume half of one database administrator's time keeps it running, about $74,700 a year fully loaded. Level 2 is roughly $83,000.
+- Level 2: assume half of one database administrator's time keeps it running, about $78,000 to $121,000 a year fully loaded. Level 2 is roughly $86,000 to $130,000.
 
-Here the vendor bill is about a tenth of the real cost. Moving to a cheaper platform would barely change the total.
+Here the vendor bill is a tenth of the real cost or less. Moving to a cheaper platform would barely change the total.
 
 **A mid-sized estate.** A company runs a lakehouse with a dozen sources, near-real-time feeds for operations, and reports read by several hundred people. It runs Fabric on a reserved F64.
 
 - Level 1: F64 reserved at about $5,003 a month comes to about $60,000 a year. Viewers no longer need Pro licenses.
-- Level 2: assume one database architect and one database administrator, about $343,000 a year fully loaded. Level 2 is roughly $403,000.
+- Level 2: assume one database architect and one database administrator, about $362,000 to $545,000 a year fully loaded. Level 2 is roughly $422,000 to $605,000.
 
-The vendor bill is now a larger share, about 15 percent, but the team still dominates.
+The vendor bill is now a larger share, 10 to 14 percent, but the team still dominates.
 
 The examples point to the same conclusion. For a mid-sized company, the platform decision is mostly a staffing decision.
 
