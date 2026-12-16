@@ -114,6 +114,29 @@ layout: default
   </div>
 </section>
 
+{% if page.tech_index %}
+<section class="section section-alt" id="technologies">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Technologies</p>
+      <h2>{{ page.tech_index_title | default: "Technology by technology" }}</h2>
+      {% if page.tech_index_intro %}<p>{{ page.tech_index_intro }}</p>{% endif %}
+    </div>
+    <div class="grid grid-2 tech-index">
+      {% for cat in page.tech_categories %}
+        {% assign items = site.healthcare_tech | where: "category", cat | sort: "name" %}
+        <div class="tech-group">
+          <h3>{{ cat }}</h3>
+          <ul>
+            {% for t in items %}<li><a href="{{ site.github.url }}{{ t.url }}">{{ t.name }}</a><span>{{ t.summary }}</span></li>{% endfor %}
+          </ul>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
 {% if page.reading %}
 <section class="section">
   <div class="wrap">

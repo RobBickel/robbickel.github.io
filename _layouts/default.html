@@ -25,7 +25,7 @@
       {{ content }}
     </main>
     {% include footer.html %}
-    {% if page.layout == 'home' or page.layout == 'landing' or page.book_tab %}{% include book-call-tab.html %}{% endif %}
+    {% if page.layout == 'home' or page.layout == 'landing' or page.layout == 'tech' or page.book_tab %}{% include book-call-tab.html %}{% endif %}
 
     <script>
       document.getElementById('navToggle').addEventListener('click', function () {

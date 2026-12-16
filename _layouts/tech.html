@@ -1,0 +1,114 @@
+---
+layout: default
+---
+{% comment %}
+Healthcare technology page (collection: healthcare_tech). Front matter: name, category, title, description, lede,
+builds[], watch[] (title/text), docs[] (label/url), related[] (slugs). Body = where it shows up in healthcare.
+{% endcomment %}
+{% assign service = "Healthcare: " | append: page.name %}
+<section class="hero landing-hero">
+  <div class="wrap">
+    <p class="eyebrow"><a href="{{ site.github.url }}/healthcare/">Healthcare</a> · {{ page.category }}</p>
+    <h1>{{ page.title }}</h1>
+    <p class="lede">{{ page.lede }}</p>
+    <div class="actions">
+      <a class="btn btn-action" data-cta="hero" href="#start">Tell us about the work {% include icon.html name="arrow-right" %}</a>
+      <a class="btn btn-ghost" href="#build">What we build</a>
+    </div>
+    <ul class="chips">
+      <li>Senior-led</li>
+      <li>Works inside your governance</li>
+      <li>Documented and handed over</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Where it shows up</p>
+      <h2>{{ page.name }} in health systems, plans, and PBMs</h2>
+    </div>
+    <div class="prose tech-context">
+      {{ content }}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="build">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">What we build and own</p>
+      <h2>{{ page.build_title | default: "The work we take on" }}</h2>
+    </div>
+    <ul class="checklist">
+      {% for b in page.builds %}<li>{{ b }}</li>{% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">What we watch for</p>
+      <h2>{{ page.watch_title | default: "Where these projects go wrong" }}</h2>
+    </div>
+    <div class="grid grid-2">
+      {% for w in page.watch %}
+      <div class="card"><h3>{{ w.title }}</h3><p>{{ w.text }}</p></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Built against published documentation</p>
+      <h2>The public sources we work from</h2>
+      <p>Everything on this page is built against published standards and vendor documentation, so the work is reviewable and your team can maintain it after us.</p>
+    </div>
+    <ul class="checklist">
+      {% for d in page.docs %}<li><a href="{{ d.url }}" target="_blank" rel="noopener">{{ d.label }}</a></li>{% endfor %}
+    </ul>
+  </div>
+</section>
+
+{% if page.related %}
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Related</p>
+      <h2>Often part of the same program</h2>
+    </div>
+    <div class="grid grid-3">
+      {% for slug in page.related %}
+        {% assign rel = site.healthcare_tech | where_exp: "t", "t.slug == slug" | first %}
+        {% if rel %}
+        <a class="card card-link path-card" href="{{ site.github.url }}{{ rel.url }}">
+          <h3>{{ rel.name }}</h3>
+          <p>{{ rel.summary }}</p>
+          <span class="text-link">{{ rel.category }} {% include icon.html name="arrow-right" %}</span>
+        </a>
+        {% endif %}
+      {% endfor %}
+    </div>
+    <p class="tech-all"><a class="text-link" href="{{ site.github.url }}/healthcare/#technologies">All healthcare technologies {% include icon.html name="arrow-right" %}</a></p>
+  </div>
+</section>
+{% endif %}
+
+{% include about-rob.html %}
+
+<section class="section" id="start">
+  <div class="wrap">
+    {% include contact-form.html service=service persona=page.persona %}
+  </div>
+</section>
+
+<div class="cta-sticky" aria-hidden="true">
+  <div class="wrap">
+    <p>Senior engineering for {{ page.name }}.</p>
+    <a class="btn btn-action btn-small" data-cta="sticky" href="#start" tabindex="-1">Tell us about the work {% include icon.html name="arrow-right" %}</a>
+  </div>
+</div>

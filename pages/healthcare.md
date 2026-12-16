@@ -104,6 +104,10 @@ fit:
   - "A health plan or PBM building interoperability APIs, pricing transparency, or new reporting on a fixed date"
   - "A data or integration team with a backlog bigger than its headcount"
   - "A systems integrator or EHR consulting firm that needs senior integration and data engineers on a program"
+tech_index: true
+tech_index_title: "Technology by technology"
+tech_index_intro: "Each technology has its own page: where it shows up in health systems, plans, and PBMs, what we build and own, where projects go wrong, and the public documentation we build against."
+tech_categories: ["Clinical interoperability", "Payer interoperability", "Integration platforms", "Data platforms", "Privacy and compliance", "Engineering", "AI"]
 reading_title: "How we think about platforms, cost, and compliance"
 reading:
   - title: "The Real Cost of a Data Platform"
