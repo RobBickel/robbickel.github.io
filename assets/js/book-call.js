@@ -62,19 +62,22 @@
       b.type = 'button'; b.className = 'booker-day'; b.dataset.day = k; b.disabled = !n;
       b.innerHTML = '<span>' + fmtDay(k, { weekday: 'short' }) + '</span><strong>' + fmtDay(k, { day: 'numeric' }) + '</strong>';
       b.setAttribute('aria-label', fmtDay(k, { weekday: 'long', month: 'long', day: 'numeric' }) + (n ? ', ' + n + ' times' : ', no times'));
-      b.addEventListener('click', function () { pickDay(this.dataset.day); });
+      b.addEventListener('click', function () { pickDay(this.dataset.day, true); });
       daysEl.appendChild(b);
     }
     prevBtn.disabled = from <= firstFrom;
     nextBtn.disabled = !more;
   }
 
-  function pickDay(k) {
+  // fromTap: a visitor chose the day. On a phone the times render below the fold, so bring them into view.
+  function pickDay(k, fromTap) {
     selectedDay = k; selected = null; form.hidden = true;
     daysEl.querySelectorAll('.booker-day').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.day === k)); });
     timesEl.innerHTML = '';
     if (!k) { failed('No open times in these two weeks.'); return; }
     var h = document.createElement('p'); h.className = 'booker-dayname'; h.textContent = fmtDay(k, { weekday: 'long', month: 'long', day: 'numeric' });
+    var hint = document.createElement('span'); hint.className = 'booker-hint'; hint.textContent = 'Choose a time';
+    h.appendChild(hint);
     timesEl.appendChild(h);
     [['Morning', function (t) { return hourIn(t) < 12; }], ['Afternoon', function (t) { return hourIn(t) >= 12; }]].forEach(function (g) {
       var list = slots[k].filter(g[1]);
@@ -89,6 +92,12 @@
       });
       timesEl.appendChild(label); timesEl.appendChild(grid);
     });
+    if (fromTap) {
+      var first = timesEl.querySelector('.booker-time');
+      if (first && first.getBoundingClientRect().bottom > window.innerHeight - 16) {
+        timesEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
   }
 
   function pickTime(btn) {

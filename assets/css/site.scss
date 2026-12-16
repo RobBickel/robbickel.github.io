@@ -727,8 +727,9 @@ a:hover { color: var(--redline); }
   &:hover:not(:disabled) { border-color: var(--ink); }
   &:disabled { background: transparent; border-color: var(--line); color: var(--line); cursor: default; span { color: var(--line); } }
   &[aria-pressed=true] { background: var(--ink); border-color: var(--ink); color: #fff; span { color: #fff; } } }
-.booker-times { margin-top: 18px; }
+.booker-times { margin-top: 18px; scroll-margin-top: 96px; }
 .booker-dayname { margin: 0 0 6px; font-weight: 600; color: var(--ink); }
+.booker-hint { display: block; margin-top: 4px; font-family: var(--mono); font-size: .74rem; font-weight: 400; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .booker-label { margin: 12px 0 6px; }
 .booker-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 6px; }
 .booker-time { padding: .6em 0; font: inherit; font-size: .92rem; font-weight: 600; background: #fffdf8; color: var(--ink); border: 1px solid var(--field-line); cursor: pointer;
