@@ -55,7 +55,7 @@ Most companies we talk to have the same problem: more systems than anyone can ke
 
 <div class="service-more">
 <h3><a href="/healthcare/">Healthcare data, integration, and engineering</a></h3>
-<p>For health systems, health plans, and PBMs: EHR integration around Epic and Oracle Health, HL7 v2 and FHIR, CMS-0057-F interoperability APIs, X12 and NCPDP, clinical and claims data platforms, and AI governance, delivered alongside your EHR team and integrators.</p>
+<p>For health systems, health plans, and PBMs: EHR integration around Epic and Oracle Health, HL7 v2 and FHIR, CMS-0057-F interoperability APIs, X12, clinical and claims data platforms, and AI governance, delivered alongside your EHR team and integrators.</p>
 <a href="/healthcare/" class="service-link">Learn more {% include icon.html name="arrow-right" %}</a>
 </div>
 
