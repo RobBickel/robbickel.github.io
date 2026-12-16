@@ -34,7 +34,7 @@ It is rarely a decision. It is usually a shortcut that stayed:
 
 ## Why it costs more
 
-The mechanics differ by platform, but each one has a way of turning misplaced reporting into cost.
+The mechanics differ by platform, but each one has a way of turning misplaced reporting into cost. (For what the platforms cost before any of this, and what the team running them costs, see [The Real Cost of a Data Platform](/blog/data-platform-costs-level-1-vs-level-2/).)
 
 **Power BI connection modes.** In Import mode, data is loaded into the semantic model on a schedule, and report interactions read the model. Microsoft allows up to 8 scheduled refreshes a day on Pro and up to 48 on Premium or Fabric capacity. In DirectQuery mode, report interactions send queries to the source, so every filter click and page load becomes work on the source system. DirectQuery is the right choice for some cases. Chosen by default, it moves reporting load onto whatever engine sits underneath.
 

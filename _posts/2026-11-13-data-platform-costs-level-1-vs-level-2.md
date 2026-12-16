@@ -1,7 +1,7 @@
 ---
-title: "Level 1 vs Level 2 Data Platform Costs: What You Pay the Vendor, and What You Pay to Run It"
+title: "The Real Cost of a Data Platform: The Vendor Bill and the Team That Runs It"
 date: 2026-11-13 09:00:00 -0600
-description: "Two ways to count what a data platform costs, worked through with published list prices and fully loaded labor costs, and a way to decide whether the platform fits your data size."
+description: "What a data platform really costs: the Fabric, Snowflake, or Databricks bill, plus the fully loaded cost of the team that runs it, worked through with two examples."
 image: /assets/img/blog/data-platform-costs-level-1-vs-level-2.png
 ---
 
@@ -11,27 +11,26 @@ This piece separates two levels of cost. **Level 1** is what you pay the vendor:
 
 Both levels are worth knowing. Level 1 is what procurement negotiates. Level 2 is what the business actually pays, and it is the number that tells you whether the platform fits your data size.
 
-All prices below are published US list prices, pay-as-you-go unless stated, as of November 2026. Your region, edition, and any committed-use discount will change them. Check the vendor's own pricing page before you budget.
+For how the platforms differ on who runs them and what it would take to leave, see [Snowflake vs Databricks vs Microsoft Fabric, and Where Airflow Fits](/blog/snowflake-vs-databricks-vs-microsoft-fabric-vs-airflow/). This piece puts numbers on the cost.
 
 ## Level 1: the vendor bill
 
-Each platform bills on a different model, and the model decides what you have to watch.
+Each platform bills on a different model, and the model decides what you have to watch. All prices below are published US list prices as of November 2026, pay-as-you-go unless stated. Your region, edition, and any committed-use discount will change them, so check the vendor's own pricing page before you budget.
 
-**Microsoft Fabric** sells capacity. You buy a capacity size and every workload in it draws from the same pool: data engineering, warehousing, pipelines, and Power BI. Capacity is priced at $0.18 per capacity unit (CU) hour in US regions, which puts an always-on F2 at about $263 a month and an F64 at about $8,410 a month. A one-year reservation brings those to about $156 and $5,003. OneLake storage is billed separately.
+| Platform | What you pay for | What to watch |
+|---|---|---|
+| Microsoft Fabric | Capacity shared by every workload, at $0.18 per capacity unit hour. An always-on F2 is about $263 a month ($156 reserved for a year); an F64 is about $8,410 ($5,003 reserved). OneLake storage is extra. | Below F64, everyone who views a report needs a Power BI Pro license at $14 per user per month. |
+| Snowflake | Credits, consumed while a warehouse runs: one an hour for X-Small, doubling with each size. $2, $3, or $4 a credit on Standard, Enterprise, or Business Critical (AWS US East). Storage about $23 per terabyte per month. | Per-second billing with a 60-second minimum every time a warehouse resumes. |
+| Databricks | Databricks Units (DBUs), priced by compute type. On AWS Premium, classic jobs compute is $0.15 per DBU and a serverless SQL warehouse $0.70. | Classic compute also bills the cloud provider's virtual machines, on a separate invoice. Serverless rates include them. |
+| Airflow (Amazon MWAA) | A small managed environment at about $0.49 an hour, roughly $358 a month. | It bills for every hour the environment exists, whether or not anything runs. Fabric can run Airflow jobs inside its capacity instead. |
 
-The licensing detail that changes the math is Power BI. On capacities smaller than F64, everyone who views a report needs a Power BI Pro license, listed at $14 per user per month since April 2025. At F64 and above, viewers can use free licenses, and only the people who build reports need Pro.
-
-**Snowflake** sells credits. A virtual warehouse consumes credits while it runs, starting at one credit an hour for an X-Small warehouse and doubling with each size. On-demand credits list at $2 on Standard, $3 on Enterprise, and $4 on Business Critical in AWS US East, and storage at about $23 per terabyte per month. Billing is per second, with a 60-second minimum each time a warehouse resumes.
-
-**Databricks** sells Databricks Units (DBUs), priced by the type of compute. On AWS Premium, classic jobs compute lists at $0.15 per DBU and a serverless SQL warehouse at $0.70 per DBU. Classic compute is billed on top of the cloud provider's virtual machines, which appear on a separate bill. Serverless rates include the compute.
-
-**Orchestration** is easy to forget because it is often a separate line. Amazon Managed Workflows for Apache Airflow (MWAA) bills a small environment at about $0.49 an hour, roughly $358 a month, for every hour the environment exists, whether or not anything runs. Fabric can run Airflow jobs inside its capacity, which moves that cost into the capacity you already pay for.
+Power BI licensing is the detail that changes the math on Fabric. At F64 and above, viewers can use free licenses, and only the people who build reports need Pro. How reports connect to the platform also moves this bill more than most teams expect; [Is Your Reporting Querying the Wrong Layer?](/blog/is-your-reporting-querying-the-wrong-layer/) explains why.
 
 ## Level 2: the team that runs it
 
 Level 2 is harder to see because it is spread across payroll, not invoices. It is also where most of the money goes.
 
-Every labor figure in this piece is a fully loaded employer cost: what a role costs you to employ, not the salary on the offer letter. The starting point is the US Bureau of Labor Statistics wage data for May 2025. Database architects earned a median of $139,500, and the top 10 percent earned more than $204,000. Database administrators earned a median of $104,620, and the top 10 percent more than $163,320. Wages are only part of what an employer pays. For management and professional occupations, wages and salaries were 67.4 percent of employer compensation costs in June 2026, with paid leave, insurance, retirement, and payroll taxes making up the rest. Dividing by 0.674 gives the fully loaded cost:
+Every labor figure in this piece is a fully loaded employer cost: what a role costs you to employ, not the salary on the offer letter. The starting point is the US Bureau of Labor Statistics wage data for May 2025. BLS has no separate category for data engineers or platform engineers, the titles most people running these platforms carry today; database architects and database administrators are the closest match. Database architects earned a median of $139,500, and the top 10 percent earned more than $204,000. Database administrators earned a median of $104,620, and the top 10 percent more than $163,320. Wages are only part of what an employer pays. For management and professional occupations, wages and salaries were 67.4 percent of employer compensation costs in June 2026, with paid leave, insurance, retirement, and payroll taxes making up the rest. Dividing by 0.674 gives the fully loaded cost:
 
 | Role | Fully loaded, median | Fully loaded, top 10 percent |
 |---|---|---|
@@ -69,9 +68,11 @@ The vendor bill is now a larger share, 10 to 14 percent, but the team still domi
 
 The examples point to the same conclusion. For a mid-sized company, the platform decision is mostly a staffing decision.
 
+If you'd like both numbers worked out for your own platform, [book a 20-minute call](/contact/#book).
+
 ## Is it worth it at your data size?
 
-In TOGAF terms, a data platform realizes information capabilities: management reporting, demand planning, customer analytics, regulatory reporting. The right size of platform follows from what those capabilities require, not from what the platform can do. Five questions get you most of the way:
+In TOGAF terms, a data platform realizes [information capabilities](/blog/own-the-capability-not-the-application/): management reporting, demand planning, customer analytics, regulatory reporting. The right size of platform follows from what those capabilities require, not from what the platform can do. Five questions get you most of the way:
 
 1. **How much data, and how fast is it growing?** If everything you report on fits comfortably in a single relational database, a full lakehouse adds Level 2 work without adding much capability.
 2. **How fresh does it need to be?** Daily or hourly reporting can be served by scheduled refreshes. Near-real-time operational feeds justify streaming and the people who can run it.
@@ -86,13 +87,26 @@ A platform is worth it when the capabilities it supports need what it does, and 
 The vendor bill can be negotiated. Level 2 is reduced by how the platform is run:
 
 - **Keep transformations and orchestration in code,** in a repository, with tests. Code can be reviewed, handed over, and fixed by someone other than its author.
-- **Fewer, better pipelines.** Retire feeds nobody reads. Every pipeline you remove is Level 2 cost you stop paying.
+- **Fewer, better pipelines.** [Retire feeds nobody reads](/blog/lifecycle-decisions-on-a-capability-map/). Every pipeline you remove is Level 2 cost you stop paying.
 - **Monitor before the business notices.** A failed load caught at 6 a.m. is a rerun. Caught at the 9 a.m. meeting, it is a morning of reconciliation.
 - **Treat upgrades as scheduled work,** not emergencies. The Airflow 2 end of life was announced well in advance, and so are most platform changes.
 - **Record decisions,** with the conditions that would make you revisit them, using TOGAF's Architecture Change Management (Phase H) as the review cadence.
 
+## Hiring for Level 2, or having it owned
+
+The worked examples assume you hire. For many companies that is the hardest way to pay for Level 2, for reasons the salary tables don't show.
+
+- **The work doesn't come in whole people.** The smaller estate needs about half a person. You can't hire half a database administrator, so you either hire a whole one or add the platform to someone's existing job, which is how most platforms end up owned by "the person who built it."
+- **One person is a single point of failure.** Vacations, sick days, and resignations all land on the platform. Covering those weeks properly is what a second hire would be for.
+- **The skills are wider than one role.** The six areas above rarely sit in one person. Someone strong on access and performance tuning may not be the person to upgrade an orchestrator or settle a dispute over what "active customer" means.
+- **Knowledge leaves with the hire.** Unless code, runbooks, and decisions live in your repositories and documentation, a departure restarts recruiting and the learning curve at the same time.
+
+A managed owner changes the shape of the cost. The six areas are covered by a team that already has the skills, the work is sized to your estate rather than to a whole headcount, cover doesn't depend on one person's calendar, and what the team knows is written down in repositories and runbooks your company owns.
+
 ## Where we come in
 
 Level 2 is the work we take on. We provide after-build ownership of your pipelines, orchestration, and the applications around your data platform, with monitoring, upgrades, access reviews, cost control, and documentation. We run change management so every change to a pipeline or a definition is assessed, tested, and recorded. And when the numbers are wrong on the morning they matter, we step in urgently and leave the platform supportable.
+
+If you'd rather start with a fixed-scope baseline, the [software portfolio audit](/portfolio-audit/) maps every system you run, the data platform included, with what each one costs to own and what to keep, consolidate, or retire.
 
 If you want to know what your platform costs at Level 2, and whether it fits your data size, [tell us about it](/contact/).

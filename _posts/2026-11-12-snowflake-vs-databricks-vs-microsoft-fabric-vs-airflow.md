@@ -51,7 +51,7 @@ The three platforms bill differently, and the billing model shapes the operating
 - **Capacity billing (Fabric)** makes the bill predictable, but moves the risk. Workloads share the capacity, and when it is overloaded Fabric smooths and then throttles work. A heavy data engineering job can slow the reports executives use. You need capacity monitoring and a decision about which workloads get priority.
 - **Orchestration** adds its own infrastructure cost if self-hosted, and its own subscription if managed.
 
-In all three cases, the largest cost is not compute. It is the people time spent fixing broken pipelines, reconciling numbers, and answering "why doesn't this match?" That cost falls fastest when pipelines are tested and owned.
+In all three cases, the largest cost is not compute. It is the people time spent fixing broken pipelines, reconciling numbers, and answering "why doesn't this match?" That cost falls fastest when pipelines are tested and owned. [The Real Cost of a Data Platform](/blog/data-platform-costs-level-1-vs-level-2/) works it through with list prices and fully loaded labor costs.
 
 ## Question 3: What would it take to leave?
 
