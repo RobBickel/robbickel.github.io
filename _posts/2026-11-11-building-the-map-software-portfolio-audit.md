@@ -3,13 +3,15 @@ title: "Building the Map: The Software Portfolio Audit as Baseline Capability Ar
 date: 2026-11-11 09:00:00 -0600
 description: "The software portfolio audit as baseline capability architecture: what it maps, what it produces, and how it sets up the next decisions."
 image: /assets/img/blog/building-the-map-software-portfolio-audit.png
+redirect_from:
+  - /blog/what-a-software-portfolio-audit-covers/
 ---
 
 Most mid-sized companies do not have a software problem. They have a visibility problem. Somewhere between the third internal tool, the fifth "temporary" integration, and the first AI agent someone built over a weekend, the business lost track of what it actually owns and what each piece is for.
 
 In enterprise architecture terms, what is missing is a **baseline architecture**: an accurate description of the current state, against which every future decision can be measured. TOGAF builds baseline descriptions into the Architecture Development Method for exactly this reason. Business, data, application, and technology baselines are developed so that gap analysis can show what must change to reach the target.
 
-A software portfolio audit is how a mid-sized company produces that baseline without an architecture department. Done well, it delivers a capability map, an application portfolio, the relationships between them, and a ranked set of decisions. This issue describes what that looks like in practice.
+A [software portfolio audit](/portfolio-audit/) is how a mid-sized company produces that baseline without an architecture department. Done well, it delivers a capability map, an application portfolio, the relationships between them, and a ranked set of decisions. This post describes what that looks like in practice.
 
 ## What the audit produces, in architecture terms
 
@@ -86,4 +88,8 @@ An audit can also start in the other direction. A company calls about an urgent 
 
 If you continue into ongoing services, the audit and every later engagement sit under the same enterprise service agreement, with separate statements of work, so there is no second procurement cycle.
 
-In the next issue, I will take the capability map and heat map the audit produces and show how they drive lifecycle decisions: what to build, what to buy, what to tolerate, and what to retire.
+The [Software Portfolio Audit](/portfolio-audit/) page sets out the scope and deliverables, and a [20-minute call](/contact/#book) is enough to scope one for your company.
+
+The next post, [Lifecycle Decisions on a Capability Map](/blog/lifecycle-decisions-on-a-capability-map/), takes the capability map and heat map the audit produces and shows how they drive lifecycle decisions: what to build, what to buy, what to tolerate, and what to retire.
+
+*Part 3 of 5 in a series on owning software at the level of business capabilities. Previous: [The Unowned Capability](/blog/the-unowned-capability-orphaned-software/). Next: [Lifecycle Decisions on a Capability Map](/blog/lifecycle-decisions-on-a-capability-map/).*

@@ -7,13 +7,13 @@ image: /assets/img/blog/data-platform-costs-level-1-vs-level-2.png
 
 Most data platform budgets are built from the vendor's pricing page. That number is real, and it is usually the smaller one.
 
-This piece separates two levels of cost. **Level 1** is what you pay the vendor: capacity, credits, compute units, storage, and the licenses people need to read the reports. **Level 2** is Level 1 plus the internal team that keeps the platform running: the people who fix pipelines, absorb source-system changes, manage access, upgrade the orchestrator, and answer "why doesn't this number match?"
+This piece separates two numbers. The **vendor bill** is what you pay the vendor: capacity, credits, compute units, storage, and the licenses people need to read the reports. The **full cost** is the vendor bill plus the internal team that keeps the platform running: the people who fix pipelines, absorb source-system changes, manage access, upgrade the orchestrator, and answer "why doesn't this number match?"
 
-Both levels are worth knowing. Level 1 is what procurement negotiates. Level 2 is what the business actually pays, and it is the number that tells you whether the platform fits your data size.
+Both are worth knowing. The vendor bill is what procurement negotiates. The full cost is what the business actually pays, and it is the number that tells you whether the platform fits your data size.
 
 For how the platforms differ on who runs them and what it would take to leave, see [Snowflake vs Databricks vs Microsoft Fabric, and Where Airflow Fits](/blog/snowflake-vs-databricks-vs-microsoft-fabric-vs-airflow/). This piece puts numbers on the cost.
 
-## Level 1: the vendor bill
+## The vendor bill
 
 Each platform bills on a different model, and the model decides what you have to watch. All prices below are published US list prices as of November 2026, pay-as-you-go unless stated. Your region, edition, and any committed-use discount will change them, so check the vendor's own pricing page before you budget.
 
@@ -26,9 +26,9 @@ Each platform bills on a different model, and the model decides what you have to
 
 Power BI licensing is the detail that changes the math on Fabric. At F64 and above, viewers can use free licenses, and only the people who build reports need Pro. How reports connect to the platform also moves this bill more than most teams expect; [Is Your Reporting Querying the Wrong Layer?](/blog/is-your-reporting-querying-the-wrong-layer/) explains why.
 
-## Level 2: the team that runs it
+## The team that runs it
 
-Level 2 is harder to see because it is spread across payroll, not invoices. It is also where most of the money goes.
+The team's cost is harder to see because it is spread across payroll, not invoices. It is also where most of the money goes.
 
 Every labor figure in this piece is a fully loaded employer cost: what a role costs you to employ, not the salary on the offer letter. The starting point is the US Bureau of Labor Statistics wage data for May 2025. BLS has no separate category for data engineers or platform engineers, the titles most people running these platforms carry today; database architects and database administrators are the closest match. Database architects earned a median of $139,500, and the top 10 percent earned more than $204,000. Database administrators earned a median of $104,620, and the top 10 percent more than $163,320. Wages are only part of what an employer pays. For management and professional occupations, wages and salaries were 67.4 percent of employer compensation costs in June 2026, with paid leave, insurance, retirement, and payroll taxes making up the rest. Dividing by 0.674 gives the fully loaded cost:
 
@@ -39,7 +39,7 @@ Every labor figure in this piece is a fully loaded employer cost: what a role co
 
 The median is a typical hire. Someone who can own a production Fabric, Snowflake, or Databricks platform without supervision is usually closer to the top of the range. Don't discount these figures for a lower-cost city, either. People with these skills are few, and they can work remotely for employers anywhere, so a St. Louis company competes with the national market. In our experience, St. Louis offers for these roles land within about 5 percent of the top of that market, far closer than regional wage tables for the overall workforce would suggest. Even these figures leave out recruiting fees, the months before a new hire is productive, and cover for vacations and departures.
 
-Here is the work Level 2 pays for, regardless of platform:
+Here is the work that team does, regardless of platform:
 
 - **Pipelines.** Failed loads, reruns, and the changes needed when a source system adds, renames, or removes a field.
 - **Orchestration.** Keeping the scheduler and every job definition current. Airflow 2 reached end of life in April 2026, so any Airflow 2 deployment still running is an upgrade someone has to own.
@@ -54,15 +54,17 @@ The following examples use the list prices and fully loaded labor costs above. T
 
 **A smaller estate.** A company reports on a few hundred gigabytes from five or six source systems, refreshed a few times a day, read by about 40 people. It runs Fabric on a reserved F2.
 
-- Level 1: F2 reserved at about $156 a month, plus 40 Power BI Pro licenses at $14, comes to roughly $8,600 a year.
-- Level 2: assume half of one database administrator's time keeps it running, about $78,000 to $121,000 a year fully loaded. Level 2 is roughly $86,000 to $130,000.
+- Vendor bill: F2 reserved at about $156 a month, plus 40 Power BI Pro licenses at $14, comes to roughly $8,600 a year.
+- Team: assume half of one database administrator's time keeps it running, about $78,000 to $121,000 a year fully loaded.
+- Full cost: roughly $86,000 to $130,000 a year.
 
 Here the vendor bill is a tenth of the real cost or less. Moving to a cheaper platform would barely change the total.
 
 **A mid-sized estate.** A company runs a lakehouse with a dozen sources, near-real-time feeds for operations, and reports read by several hundred people. It runs Fabric on a reserved F64.
 
-- Level 1: F64 reserved at about $5,003 a month comes to about $60,000 a year. Viewers no longer need Pro licenses.
-- Level 2: assume one database architect and one database administrator, about $362,000 to $545,000 a year fully loaded. Level 2 is roughly $422,000 to $605,000.
+- Vendor bill: F64 reserved at about $5,003 a month comes to about $60,000 a year. Viewers no longer need Pro licenses.
+- Team: assume one database architect and one database administrator, about $362,000 to $545,000 a year fully loaded.
+- Full cost: roughly $422,000 to $605,000 a year.
 
 The vendor bill is now a larger share, 10 to 14 percent, but the team still dominates.
 
@@ -74,27 +76,27 @@ If you'd like both numbers worked out for your own platform, [book a 20-minute c
 
 In TOGAF terms, a data platform realizes [information capabilities](/blog/own-the-capability-not-the-application/): management reporting, demand planning, customer analytics, regulatory reporting. The right size of platform follows from what those capabilities require, not from what the platform can do. Five questions get you most of the way:
 
-1. **How much data, and how fast is it growing?** If everything you report on fits comfortably in a single relational database, a full lakehouse adds Level 2 work without adding much capability.
+1. **How much data, and how fast is it growing?** If everything you report on fits comfortably in a single relational database, a full lakehouse adds work for the team that runs it without adding much capability.
 2. **How fresh does it need to be?** Daily or hourly reporting can be served by scheduled refreshes. Near-real-time operational feeds justify streaming and the people who can run it.
-3. **How many sources, and how often do they change?** Every source is a pipeline someone owns. The number of sources predicts Level 2 cost better than data volume does.
+3. **How many sources, and how often do they change?** Every source is a pipeline someone owns. The number of sources predicts the team's cost better than data volume does.
 4. **How many people read the reports?** On Fabric, the viewer count decides when capacity beats per-user licensing. At list price, a reserved F64 costs about the same as Pro licenses for roughly 360 viewers, and about 600 at pay-as-you-go.
-5. **Who will own it after launch?** If the answer is "the person who built it," the Level 2 cost is already being paid, just without a plan for when that person moves on.
+5. **Who will own it after launch?** If the answer is "the person who built it," the team cost is already being paid, just without a plan for when that person moves on.
 
-A platform is worth it when the capabilities it supports need what it does, and when the Level 2 cost has a named owner and a budget. It is oversized when its main effect is to add pipelines, licenses, and a scheduler that one person keeps alive.
+A platform is worth it when the capabilities it supports need what it does, and when the cost of running it has a named owner and a budget. It is oversized when its main effect is to add pipelines, licenses, and a scheduler that one person keeps alive.
 
-## Making the Level 2 number smaller
+## Making the running cost smaller
 
-The vendor bill can be negotiated. Level 2 is reduced by how the platform is run:
+The vendor bill can be negotiated. The cost of the team is reduced by how the platform is run:
 
 - **Keep transformations and orchestration in code,** in a repository, with tests. Code can be reviewed, handed over, and fixed by someone other than its author.
-- **Fewer, better pipelines.** [Retire feeds nobody reads](/blog/lifecycle-decisions-on-a-capability-map/). Every pipeline you remove is Level 2 cost you stop paying.
+- **Fewer, better pipelines.** [Retire feeds nobody reads](/blog/lifecycle-decisions-on-a-capability-map/). Every pipeline you remove is running cost you stop paying.
 - **Monitor before the business notices.** A failed load caught at 6 a.m. is a rerun. Caught at the 9 a.m. meeting, it is a morning of reconciliation.
 - **Treat upgrades as scheduled work,** not emergencies. The Airflow 2 end of life was announced well in advance, and so are most platform changes.
 - **Record decisions,** with the conditions that would make you revisit them, using TOGAF's Architecture Change Management (Phase H) as the review cadence.
 
-## Hiring for Level 2, or having it owned
+## Hiring the team, or having the platform owned
 
-The worked examples assume you hire. For many companies that is the hardest way to pay for Level 2, for reasons the salary tables don't show.
+The worked examples assume you hire. For many companies that is the hardest way to pay for running a platform, for reasons the salary tables don't show.
 
 - **The work doesn't come in whole people.** The smaller estate needs about half a person. You can't hire half a database administrator, so you either hire a whole one or add the platform to someone's existing job, which is how most platforms end up owned by "the person who built it."
 - **One person is a single point of failure.** Vacations, sick days, and resignations all land on the platform. Covering those weeks properly is what a second hire would be for.
@@ -105,8 +107,8 @@ A managed owner changes the shape of the cost. The six areas are covered by a te
 
 ## Where we come in
 
-Level 2 is the work we take on. We provide after-build ownership of your pipelines, orchestration, and the applications around your data platform, with monitoring, upgrades, access reviews, cost control, and documentation. We run change management so every change to a pipeline or a definition is assessed, tested, and recorded. And when the numbers are wrong on the morning they matter, we step in urgently and leave the platform supportable.
+Running the platform is the work we take on. We provide after-build ownership of your pipelines, orchestration, and the applications around your data platform, with monitoring, upgrades, access reviews, cost control, and documentation. We run change management so every change to a pipeline or a definition is assessed, tested, and recorded. And when the numbers are wrong on the morning they matter, we step in urgently and leave the platform supportable.
 
 If you'd rather start with a fixed-scope baseline, the [software portfolio audit](/portfolio-audit/) maps every system you run, the data platform included, with what each one costs to own and what to keep, consolidate, or retire.
 
-If you want to know what your platform costs at Level 2, and whether it fits your data size, [tell us about it](/contact/).
+If you want to know what your platform really costs to run, and whether it fits your data size, [tell us about it](/contact/).

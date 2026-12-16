@@ -3,11 +3,13 @@ title: "Lifecycle Decisions on a Capability Map: Build, Buy, Tolerate, Retire"
 date: 2026-11-12 09:00:00 -0600
 description: "Build, buy, tolerate, or retire: making lifecycle decisions for each application against the capability it supports."
 image: /assets/img/blog/lifecycle-decisions-on-a-capability-map.png
+redirect_from:
+  - /blog/build-vs-buy-vs-retire-software-decisions/
 ---
 
 "Should we build it or buy it?" is one of the most common technology questions in a growing company. It is a good question asked at the wrong level. It treats each decision as a choice about one system, when the decision that actually matters is how a business capability should be realized over the next several years, and whether some of what the business currently runs should exist at all.
 
-With a capability map and a heat map in hand, which the previous issue described how to produce, lifecycle decisions become far more disciplined. This issue covers how to make them: starting from the capability, using an assessment model to classify what you have, choosing a realization strategy, and then carrying the decision through the full lifecycle, including the part most companies skip, which is retirement.
+With a capability map and a heat map in hand, which [the previous post](/blog/building-the-map-software-portfolio-audit/) described how to produce, lifecycle decisions become far more disciplined. This post covers how to make them: starting from the capability, using an assessment model to classify what you have, choosing a realization strategy, and then carrying the decision through the full lifecycle, including the part most companies skip, which is retirement.
 
 ## Start from the capability
 
@@ -82,4 +84,8 @@ We own **change management** for the transitions: migrations, consolidations, an
 
 The principle behind all of this is simple. The best software portfolios are not the most advanced. They are the smallest that do the job well, with every remaining component owned and on a lifecycle someone has chosen.
 
-In the final issue of this series, I will look at how direction and ownership divide between leadership roles, and where a fractional CTO and managed software services each fit.
+If you don't have the map yet, a [portfolio audit](/portfolio-audit/) produces it. If you have decisions waiting for someone to carry them out, [book a 20-minute call](/contact/#book).
+
+The final post in this series, [Direction and Ownership](/blog/direction-and-ownership-fractional-cto-managed-software-services/), looks at how direction and ownership divide between leadership roles, and where a fractional CTO and managed software services each fit.
+
+*Part 4 of 5 in a series on owning software at the level of business capabilities. Previous: [Building the Map](/blog/building-the-map-software-portfolio-audit/). Next: [Direction and Ownership](/blog/direction-and-ownership-fractional-cto-managed-software-services/).*

@@ -25,7 +25,7 @@ So the first distinction is simple. Two of these produce something a customer ca
 
 ## Start with who is asking
 
-The architecture habit is to start from the requirement, not the solution. In TOGAF terms these frameworks are constraints and requirements on the architecture, and they belong in the same place as any other requirement: traced to the stakeholder who raised it.
+The architecture habit is to start from the requirement, not the solution. In [TOGAF terms](/blog/own-the-capability-not-the-application/) these frameworks are constraints and requirements on the architecture, and they belong in the same place as any other requirement: traced to the stakeholder who raised it.
 
 - **US customers buying software or services from you** usually ask for SOC 2.
 - **International customers and large enterprise procurement teams** often accept or prefer ISO 27001.
@@ -83,4 +83,4 @@ Frameworks fail at the application layer: the custom portal, the integration, th
 
 We provide after-build ownership of those systems, run to the controls your framework requires: named owners, access reviews, patching on a schedule, tested recovery, and records an auditor can read. We run change management so every change to production is assessed, tested, and recorded. And when an audit or a customer questionnaire surfaces a system nobody can answer for, we step in urgently, make it supportable, and leave it documented.
 
-If an audit or questionnaire is coming and some of your systems have no clear owner, [tell us about them](/contact/).
+For the questionnaire that usually arrives before any certification, see [How to Answer a Security Questionnaire About Software You Didn't Build](/blog/answering-security-questionnaires-software-you-didnt-build/), and for a fast look at what is exposed in your code today, [security scanning](/services/security-scanning/). If an audit or questionnaire is coming and some of your systems have no clear owner, [tell us about them](/contact/).

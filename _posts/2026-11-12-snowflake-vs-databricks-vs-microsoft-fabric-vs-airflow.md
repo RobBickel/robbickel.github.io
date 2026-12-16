@@ -21,7 +21,7 @@ Choosing a platform takes a quarter. Owning what you build on it takes years. Th
 
 ## Start with the capability, not the engine
 
-In TOGAF terms, a data platform realizes information capabilities that the rest of the business depends on: financial reporting, demand planning, customer analytics, regulatory reporting. The useful first question is not "which engine?" but "which capabilities depend on this data, who owns them, and how fresh and correct must the data be?"
+In TOGAF terms, a data platform realizes [information capabilities](/blog/own-the-capability-not-the-application/) that the rest of the business depends on: financial reporting, demand planning, customer analytics, regulatory reporting. The useful first question is not "which engine?" but "which capabilities depend on this data, who owns them, and how fresh and correct must the data be?"
 
 Answering that exposes what you will own regardless of the platform:
 
@@ -77,4 +77,4 @@ Data platforms rarely fail at the engine. They fail in the pipelines: a source s
 
 We take on that ownership. That means after-build ownership of your pipelines, orchestration, and the applications around your data platform, with monitoring, tests, upgrades (including the Airflow 2 to 3 migration), access reviews, and documentation. It means change management so every change to a pipeline or definition is assessed, tested, and recorded. And it means urgent help when the numbers are wrong on the morning they matter and nobody knows why.
 
-If a report your business runs on depends on a pipeline nobody owns, [tell us about it](/contact/).
+If reports have become slow or expensive, [Is Your Reporting Querying the Wrong Layer?](/blog/is-your-reporting-querying-the-wrong-layer/) is the usual first suspect. If you want the whole estate mapped, the platform included, start with a [software portfolio audit](/portfolio-audit/). If a report your business runs on depends on a pipeline nobody owns, [tell us about it](/contact/).

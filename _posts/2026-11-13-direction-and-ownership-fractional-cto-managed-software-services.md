@@ -3,11 +3,13 @@ title: "Direction and Ownership: The Fractional CTO and Managed Software Service
 date: 2026-11-13 09:00:00 -0600
 description: "Where a fractional CTO and managed software services each sit in the architecture operating model, and when you need one, the other, or both."
 image: /assets/img/blog/direction-and-ownership-fractional-cto-managed-software-services.png
+redirect_from:
+  - /blog/fractional-cto-vs-managed-software-services/
 ---
 
 Companies without an in-house technology leader eventually reach a point where they know they need someone. Two answers come up most often: engage a fractional CTO, or engage a managed software services provider. They are frequently presented as alternatives. In architecture terms they are not. They cover different halves of the same operating model, and understanding which half is missing is the fastest way to choose well.
 
-This series has argued that software should be owned at the level of business capabilities, that unowned capabilities are a governance gap, that a portfolio audit builds the map, and that lifecycle decisions follow from it. This final issue asks who should do each part of that work.
+This series has argued that [software should be owned at the level of business capabilities](/blog/own-the-capability-not-the-application/), that [unowned capabilities are a governance gap](/blog/the-unowned-capability-orphaned-software/), that [a portfolio audit builds the map](/blog/building-the-map-software-portfolio-audit/), and that [lifecycle decisions follow from it](/blog/lifecycle-decisions-on-a-capability-map/). This final post asks who should do each part of that work.
 
 ## The architecture operating model
 
@@ -65,7 +67,7 @@ The problems a leadership team describes are usually a reliable guide:
 - "We can't answer security questions about our own systems." This calls for ownership.
 - "Small changes take months because nobody owns the code." This calls for ownership.
 - "Something critical broke and the people who built it are gone." This calls for ownership, starting with break-fix.
-- "We have too many tools and don't know what to cut." This calls for both, starting with a portfolio audit.
+- "We have too many tools and don't know what to cut." This calls for both, starting with a [portfolio audit](/portfolio-audit/).
 
 ## How the two work together
 
@@ -95,8 +97,10 @@ Ownership is needed for everything that follows: registering each AI component a
 
 ## Where my agency fits
 
-We provide both halves, deliberately separated. Technical advisory, including fractional CTO work, covers direction. Managed software services cover ownership: after-build ownership of the applications behind your capabilities, change management for every transition, and break-fix and urgent consulting when something critical needs senior attention now. Both sit under one enterprise service agreement, with separate statements of work, so each can be scaled independently and neither requires a new procurement cycle.
+We provide both halves, deliberately separated. [Technical advisory](/services/consulting/), including fractional CTO work, covers direction. Managed software services cover ownership: after-build ownership of the applications behind your capabilities, change management for every transition, and break-fix and urgent consulting when something critical needs senior attention now. Both sit under one enterprise service agreement, with separate statements of work, so each can be scaled independently and neither requires a new procurement cycle.
 
 A company can start with either. One that begins with an urgent fix may discover it needs ownership. One that begins with direction may find nobody is positioned to carry it out. Either way, the capability map is where the two meet.
 
-That closes this first series. If you want a starting point for your own company, it is the same one I gave in the first issue: draft the Level 1 and Level 2 capability map, put every system against it, and name an owner for each capability. What you see will tell you whether you are missing direction, ownership, or both.
+That closes the series. If you want a starting point for your own company, it is the same one from [the first post](/blog/own-the-capability-not-the-application/): draft the Level 1 and Level 2 capability map, put every system against it, and name an owner for each capability. What you see will tell you whether you are missing direction, ownership, or both. If you would like to talk it through, [book a 20-minute call](/contact/#book).
+
+*Part 5 of 5 in a series on owning software at the level of business capabilities. Previous: [Lifecycle Decisions on a Capability Map](/blog/lifecycle-decisions-on-a-capability-map/).*

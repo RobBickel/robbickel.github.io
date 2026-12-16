@@ -78,4 +78,4 @@ Misplaced reporting is an ownership problem as much as a design problem. It accu
 
 We take on that ownership: after-build ownership of your pipelines, serving layer, and the reporting that depends on them, with monitoring, cost control, and documentation. We run change management so new reports and models are reviewed against where they should connect. And when reports slow down or a bill jumps and nobody knows why, we step in urgently, find the cause, and leave it supportable.
 
-If your reports are slower or more expensive than they should be, [tell us about it](/contact/).
+For how the platforms compare on what you are committing to run, see [Snowflake vs Databricks vs Microsoft Fabric, and Where Airflow Fits](/blog/snowflake-vs-databricks-vs-microsoft-fabric-vs-airflow/). If your reports are slower or more expensive than they should be, [tell us about it](/contact/).

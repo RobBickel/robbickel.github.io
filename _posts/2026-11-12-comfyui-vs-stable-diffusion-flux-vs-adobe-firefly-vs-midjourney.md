@@ -25,7 +25,7 @@ As with most technology comparisons, these are not four versions of the same pro
 
 The architecture question is which business capability the imagery supports, and how much the business depends on it. A team generating mood boards for internal discussion has a very different requirement from a retailer generating thousands of catalog variations a month, or a manufacturer rendering product configurations for a quoting tool.
 
-Map it the way you would any other capability: name it (Product Content Production, Campaign Asset Creation, Configurator Rendering), give it an owner, and define what good looks like. Then list what you will own regardless of the tool:
+Map it [the way you would any other capability](/blog/own-the-capability-not-the-application/): name it (Product Content Production, Campaign Asset Creation, Configurator Rendering), give it an owner, and define what good looks like. Then list what you will own regardless of the tool:
 
 - **Rights and licensing.** What you may do commercially with the model and its outputs, and what protection you have if an output is challenged.
 - **Brand governance.** Approved styles, prohibited content, review before publishing, and disclosure where you have committed to it.
@@ -76,4 +76,4 @@ Generative imagery becomes a business system the moment a product page, catalog,
 
 We take on that ownership: after-build ownership of self-hosted pipelines and the applications that call them, with pinned versions, reviewed custom nodes, monitoring, licensing records, and documentation. We run change management so model and workflow updates are tested against approved outputs before they reach production. And when a pipeline the business depends on stops working, or a license question surfaces, we step in urgently and leave it supportable.
 
-If your team is already producing imagery this way, [tell us about it](/contact/).
+Image tools are one part of a wider pattern: AI experiments that quietly become infrastructure. Our [AI sprawl cleanup](/ai-sprawl/) inventories them, assigns owners, and decides what to keep. If your team is already producing imagery this way, [tell us about it](/contact/).

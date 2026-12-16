@@ -3,11 +3,13 @@ title: "The Unowned Capability: Orphaned Software Through an Architecture Lens"
 date: 2026-11-10 09:00:00 -0600
 description: "Orphaned software as an architecture problem: how capabilities lose their owners, how to find them, and how to restore ownership."
 image: /assets/img/blog/the-unowned-capability-orphaned-software.png
+redirect_from:
+  - /blog/orphaned-software-hidden-business-risk/
 ---
 
 Most established companies have at least one system that runs something important and that nobody is accountable for. Billing reconciliation, order routing, customer onboarding, field scheduling. It was built by someone who has moved on. It mostly works. People are reluctant to touch it.
 
-The usual name for this is orphaned software. In the last issue I argued that ownership belongs at the level of the business capability rather than the individual application. Seen that way, orphaned software is more precisely described as an **unowned capability**: an ability the business depends on, realized by components that no one is accountable for keeping healthy, changing safely, or retiring on purpose.
+The usual name for this is orphaned software. In [the first post in this series](/blog/own-the-capability-not-the-application/) I argued that ownership belongs at the level of the business capability rather than the individual application. Seen that way, orphaned software is more precisely described as an **unowned capability**: an ability the business depends on, realized by components that no one is accountable for keeping healthy, changing safely, or retiring on purpose.
 
 The distinction is practical. An orphaned application sounds like a technical problem to be fixed. An unowned capability is a governance gap, and it is closed with governance: a named owner, a known lifecycle state, and a service level that matches its importance.
 
@@ -53,7 +55,7 @@ Ownership can be restored without rebuilding anything. The sequence I recommend:
 3. **Bring access into company custody.** Move accounts to company-owned identities, store credentials in a managed vault, and record who can do what.
 4. **Baseline the realization.** Describe the components, their dependencies, and their data flows. A simple ArchiMate-style view of the capability, its application components, and its interfaces is enough.
 5. **Set a service level proportional to importance.** Monitoring, tested recovery, and response targets for critical capabilities. Lighter treatment, chosen deliberately, for the rest.
-6. **Assign a lifecycle state.** Decide whether each component is being invested in, tolerated, migrated, or eliminated. The next issues cover how to make that decision well.
+6. **Assign a lifecycle state.** Decide whether each component is being invested in, tolerated, migrated, or eliminated. [Lifecycle Decisions on a Capability Map](/blog/lifecycle-decisions-on-a-capability-map/) covers how to make that decision well.
 
 After these steps the capability has an owner, a documented realization, and a future someone has chosen. That is the difference between a system that happens to run and one the business actually controls.
 
@@ -77,4 +79,8 @@ Restoring ownership once is not the same as keeping it. Capabilities lose owners
 
 That ongoing work is what my agency does. We take after-build ownership of the applications behind a set of capabilities and own change management for them, so every change is governed and every component stays owned. When something needs attention urgently, the same team that knows the estate is the one that responds.
 
-In the next issue, I will describe how a portfolio audit builds the capability map in the first place: the discovery methods, the analysis, and the decisions it should leave you ready to make.
+If one of your capabilities has already lost its owner, [book a 20-minute call](/contact/#book).
+
+The next post, [Building the Map](/blog/building-the-map-software-portfolio-audit/), describes how a portfolio audit builds the capability map in the first place: the discovery methods, the analysis, and the decisions it should leave you ready to make.
+
+*Part 2 of 5 in a series on owning software at the level of business capabilities. Previous: [Own the Capability, Not the Application](/blog/own-the-capability-not-the-application/). Next: [Building the Map](/blog/building-the-map-software-portfolio-audit/).*

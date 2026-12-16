@@ -86,4 +86,8 @@ You do not need an architecture team to begin. A focused first pass looks like t
 
 The result is not a document for a shelf. It is the operating picture for every software decision you make next. Most leadership teams find that drafting the map is the easy part. Keeping it true, with every component owned, every change governed, and every lifecycle decision carried through, is the ongoing work. That is where a partner earns its place, and it is the work my team takes on.
 
-This newsletter will work through that picture one layer at a time: what happens to capabilities nobody owns, how a portfolio audit builds the map, how build, buy, and retire decisions follow from it, and how leadership and operational ownership divide the work.
+This series works through that picture one layer at a time: what happens to [capabilities nobody owns](/blog/the-unowned-capability-orphaned-software/), how a [portfolio audit builds the map](/blog/building-the-map-software-portfolio-audit/), how [build, buy, and retire decisions](/blog/lifecycle-decisions-on-a-capability-map/) follow from it, and how [leadership and operational ownership divide the work](/blog/direction-and-ownership-fractional-cto-managed-software-services/).
+
+If you would rather have the map built with you, the [software portfolio audit](/portfolio-audit/) is a fixed-scope way to produce it, and a [20-minute call](/contact/#book) is enough to scope one.
+
+*Part 1 of 5 in a series on owning software at the level of business capabilities. Next: [The Unowned Capability](/blog/the-unowned-capability-orphaned-software/).*

@@ -25,7 +25,7 @@ If your team learned one of these platforms under a name that no longer exists, 
 
 The TOGAF Standard treats a technology choice like this as part of Opportunities and Solutions (Phase E of the Architecture Development Method): you decide what the business needs to be able to do, then choose how to realize it. In ArchiMate terms, the AI platform is a technology service. The thing your business depends on is the application service built on top of it, and the business capability that service supports.
 
-That framing changes the question. You are not buying Foundry or Bedrock. You are deciding how a capability such as Customer Service, Quote to Order, or Contract Review will be realized, and which parts of that realization you will own regardless of the platform:
+That framing changes the question. You are not buying Foundry or Bedrock. You are deciding how a [capability](/blog/own-the-capability-not-the-application/) such as Customer Service, Quote to Order, or Contract Review will be realized, and which parts of that realization you will own regardless of the platform:
 
 - **Prompts, instructions, and agent definitions.** These are source code. They need version control, review, and a release process.
 - **Evaluation sets.** The examples you use to check that the agent still behaves correctly. Without them, every model update is a guess.
@@ -85,4 +85,4 @@ The platform decision is a few weeks of work. The ownership is the long part, an
 
 We take on that ownership. That means after-build ownership of AI agents and the applications around them (monitoring, evaluations, model upgrades, access, and documentation), change management for every update so it is tested and recorded, and urgent help when something in production is failing and the person who built it is gone. If you are choosing a platform now, we can also help you make the decision with the run plan written first.
 
-If any of this describes a system you already depend on, [tell us about it](/contact/).
+If AI agents and tools are already spreading across your teams, [AI sprawl cleanup](/ai-sprawl/) is where to start. If any of this describes a system you already depend on, [tell us about it](/contact/).
