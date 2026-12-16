@@ -32,7 +32,7 @@ steps:
     text: "Hand over cleanly to your team with runbooks and tests, or keep after-build ownership: monitoring, upgrades, and change management at a service level matched to each capability's importance."
 platforms_eyebrow: "What we work on"
 platforms_title: "The standards, platforms, and engines behind the work"
-platforms_intro: "We don't replace your certified EHR analysts. We take on the integration, data, and engineering work around the EHR, and work with your EHR team on everything that touches it. Everything below is built against published standards and publicly documented vendor APIs. Where a platform's documentation is licensed only to its customers, we work through your access."
+platforms_intro: "We don't replace your certified EHR analysts. We take on the integration, data, and engineering work around the EHR, and work with your EHR team on everything that touches it. Everything below is built against published standards and publicly documented vendor APIs. Where a platform's documentation is licensed only to its customers, we work through your access: <a href=\"#technologies\">see those platforms</a>."
 platforms:
   - name: "EHR integration and interoperability"
     text: "Connecting the EHR to everything else, and the outside world to the EHR."
@@ -105,9 +105,9 @@ fit:
   - "A data or integration team with a backlog bigger than its headcount"
   - "A systems integrator or EHR consulting firm that needs senior integration and data engineers on a program"
 tech_index: true
-tech_index_title: "Technology by technology"
-tech_index_intro: "Each technology has its own page: where it shows up in health systems, plans, and PBMs, what we build and own, where projects go wrong, and the public documentation we build against."
-tech_categories: ["Clinical interoperability", "Payer interoperability", "Integration platforms", "Data platforms", "Privacy and compliance", "Engineering", "AI"]
+tech_index_title: "Platforms we work on through your access"
+tech_index_intro: "Some of healthcare's most important platforms and standards are documented only for their licensed customers or members. We work on them through your organization's access, under your agreements and change control. Each has its own page."
+tech_categories: ["EHR platforms", "Integration engines", "Payer platforms", "Pharmacy and quality standards"]
 reading_title: "How we think about platforms, cost, and compliance"
 reading:
   - title: "The Real Cost of a Data Platform"
@@ -130,4 +130,42 @@ faq:
     a: "I lead every engagement personally and I'm responsible for the outcome: direction, priorities, and hands-on work on architecture and the riskiest changes. Our onshore and nearshore engineers handle implementation and day-to-day coverage in U.S.-aligned time zones, with knowledge shared so nothing depends on one person."
   - q: "How is it structured?"
     a: "Under your vendor agreement or ours, with a statement of work per scope: fixed deliverables for defined pieces of work, senior capacity for programs, and an ongoing statement of work for anything we own after go-live."
+redirect_from:
+  - /healthcare/42-cfr-part-2/
+  - /healthcare/ai-governance/
+  - /healthcare/apache-airflow/
+  - /healthcare/apigee/
+  - /healthcare/application-engineering/
+  - /healthcare/aws-healthlake/
+  - /healthcare/azure-api-management/
+  - /healthcare/azure-health-data-services/
+  - /healthcare/c-cda/
+  - /healthcare/cms-0057-f/
+  - /healthcare/databricks/
+  - /healthcare/dbt/
+  - /healthcare/de-identification/
+  - /healthcare/dicom/
+  - /healthcare/digital-quality-measures/
+  - /healthcare/epic/
+  - /healthcare/fhir/
+  - /healthcare/fivetran/
+  - /healthcare/generative-ai/
+  - /healthcare/google-cloud-healthcare-api/
+  - /healthcare/hipaa-cloud/
+  - /healthcare/hl7-v2/
+  - /healthcare/intersystems-iris-for-health/
+  - /healthcare/kafka/
+  - /healthcare/kubernetes/
+  - /healthcare/microsoft-fabric/
+  - /healthcare/mirth-connect/
+  - /healthcare/mulesoft/
+  - /healthcare/observability/
+  - /healthcare/omop/
+  - /healthcare/oracle-health/
+  - /healthcare/patient-identity-empi/
+  - /healthcare/risk-adjustment-encounter-data/
+  - /healthcare/snowflake/
+  - /healthcare/tefca/
+  - /healthcare/terraform/
+  - /healthcare/x12-edi/
 ---

@@ -64,9 +64,16 @@ builds[], watch[] (title/text), docs[] (label/url), related[] (slugs). Body = wh
 <section class="section section-alt">
   <div class="wrap split">
     <div>
+      {% if page.access == "client" %}
+      <p class="eyebrow">How we get access</p>
+      <h2>Working through your access</h2>
+      <p>{{ page.access_note }}</p>
+      <p>The public references for {{ page.name }} are listed here. The detailed documentation comes through your organization.</p>
+      {% else %}
       <p class="eyebrow">Built against published documentation</p>
       <h2>The public sources we work from</h2>
       <p>Everything on this page is built against published standards and vendor documentation, so the work is reviewable and your team can maintain it after us.</p>
+      {% endif %}
     </div>
     <ul class="checklist">
       {% for d in page.docs %}<li><a href="{{ d.url }}" target="_blank" rel="noopener">{{ d.label }}</a></li>{% endfor %}
