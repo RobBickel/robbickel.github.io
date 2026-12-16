@@ -35,7 +35,7 @@ A practical capability map for a company of a few hundred people usually has:
 
 Each application, integration, automation, and data store is then mapped to the Level 2 capabilities it realizes. That single cross-reference does more for portfolio clarity than any amount of documentation about individual systems. It shows where several systems realize the same capability, which capabilities have no reliable realization at all, and which components carry a disproportionate share of the business.
 
-The map becomes truly useful when it carries a heat map. Rate each Level 2 capability on two dimensions: strategic importance to the business, and the current performance of its realization. The capabilities that score high on importance and low on performance are where investment belongs. Those that score low on both are candidates for simplification or retirement, a judgment I will come back to in a later issue.
+The map becomes truly useful when it carries a heat map. Rate each Level 2 capability on two dimensions: strategic importance to the business, and the current performance of its realization. The capabilities that score high on importance and low on performance are where investment belongs. Those that score low on both are candidates for simplification or retirement, a judgment covered in [Lifecycle Decisions on a Capability Map](/blog/lifecycle-decisions-on-a-capability-map/).
 
 ## What changes when capabilities have owners
 
