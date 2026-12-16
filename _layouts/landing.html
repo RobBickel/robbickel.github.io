@@ -61,6 +61,29 @@ layout: default
   </div>
 </section>
 
+{% if page.platforms %}
+<section class="section" id="platforms">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">{{ page.platforms_eyebrow | default: "Platforms" }}</p>
+      <h2>{{ page.platforms_title }}</h2>
+      {% if page.platforms_intro %}<p>{{ page.platforms_intro }}</p>{% endif %}
+    </div>
+    <div class="grid grid-2 platform-cards">
+      {% for pl in page.platforms %}
+      <div class="card platform-card" id="{{ pl.name | slugify }}">
+        <h3>{{ pl.name }}</h3>
+        <p>{{ pl.text }}</p>
+        <ul class="checklist">
+          {% for item in pl.items %}<li>{{ item }}</li>{% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
 <section class="section">
   <div class="wrap">
     <div class="section-head">
@@ -90,6 +113,26 @@ layout: default
     </ul>
   </div>
 </section>
+
+{% if page.reading %}
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Further reading</p>
+      <h2>{{ page.reading_title | default: "Go deeper" }}</h2>
+    </div>
+    <div class="grid grid-3">
+      {% for r in page.reading %}
+      <a class="card card-link path-card" href="{{ site.github.url }}{{ r.url }}">
+        <h3>{{ r.title }}</h3>
+        <p>{{ r.text }}</p>
+        <span class="text-link">Read the article {% include icon.html name="arrow-right" %}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
 
 {% if page.faq %}
 <section class="section">

@@ -107,7 +107,7 @@ A managed owner changes the shape of the cost. The six areas are covered by a te
 
 ## Where we come in
 
-Running the platform is the work we take on. We provide after-build ownership of your pipelines, orchestration, and the applications around your data platform, with monitoring, upgrades, access reviews, cost control, and documentation. We run change management so every change to a pipeline or a definition is assessed, tested, and recorded. And when the numbers are wrong on the morning they matter, we step in urgently and leave the platform supportable.
+Running the platform is the work we take on, as [data platform ownership](/data-platforms/). We provide after-build ownership of your pipelines, orchestration, and the applications around your data platform, with monitoring, upgrades, access reviews, cost control, and documentation. We run change management so every change to a pipeline or a definition is assessed, tested, and recorded. And when the numbers are wrong on the morning they matter, we step in urgently and leave the platform supportable.
 
 If you'd rather start with a fixed-scope baseline, the [software portfolio audit](/portfolio-audit/) maps every system you run, the data platform included, with what each one costs to own and what to keep, consolidate, or retire.
 

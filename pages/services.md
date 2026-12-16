@@ -2,7 +2,7 @@
 layout: page
 title: Services
 permalink: /services/
-description: Portfolio audits, after-build ownership, change management, and break-fix for the applications your business runs on, plus technical advisory and development.
+description: Portfolio audits, after-build ownership, change management, and break-fix for the applications and data platforms your business runs on, plus technical advisory and development.
 ---
 
 # Services
@@ -46,6 +46,12 @@ Most companies we talk to have the same problem: more systems than anyone can ke
 <p class="eyebrow">Also available</p>
 
 <div class="services-more">
+
+<div class="service-more">
+<h3><a href="/data-platforms/">Data platform ownership</a></h3>
+<p>After-build ownership for the pipelines leadership's numbers come from: Apache Airflow, ELT and integration pipelines, Databricks, and Palantir Foundry, as well as Snowflake and Microsoft Fabric. Monitored, tested, upgraded, documented, and kept within budget.</p>
+<a href="/data-platforms/" class="service-link">Learn more {% include icon.html name="arrow-right" %}</a>
+</div>
 
 <div class="service-more">
 <h3><a href="/embedded-engineering/">Hardware and embedded engineering</a></h3>
