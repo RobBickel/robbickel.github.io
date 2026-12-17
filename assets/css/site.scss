@@ -692,8 +692,8 @@ a:hover { color: var(--redline); }
 @media (max-width: 640px) { .course-preview { height: 70vh; } }
 
 // ------------------------------------------------
-// "Book a call": a fixed tab on the right edge of the pages LinkedIn ads land on (desktop), and a pill above the
-// sticky bar on phones. Redline, like the primary action.
+// "Book a call": a fixed tab on the right edge of the pages LinkedIn ads land on (desktop only; hidden on phones,
+// which have the sticky bar). Redline, like the primary action.
 .book-tab {
   position: fixed; right: 0; top: 50%; z-index: 60;
   transform: translateY(-50%) rotate(180deg); writing-mode: vertical-rl;
@@ -704,12 +704,7 @@ a:hover { color: var(--redline); }
   .icon { transform: rotate(90deg); }
   &:hover, &:focus-visible { background: var(--action-hover); color: #fff; }
   &:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
-  @media (max-width: 720px) {
-    top: auto; bottom: 84px; right: 12px; transform: none; writing-mode: horizontal-tb;
-    padding: 10px 14px; border-right: 2px solid var(--ink); box-shadow: 3px 3px 0 var(--ink);
-    .icon { transform: none; }
-  }
-  @media print { display: none; }
+  @media (max-width: 720px), print { display: none; } // phones already have the sticky bar
 }
 
 // Contact page: the booking embed comes first.
