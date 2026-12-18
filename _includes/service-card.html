@@ -1,0 +1,9 @@
+{% comment %}
+  One service or guide card. class: service-core | service-more | service-card (default); num: optional "01" badge;
+  title, href, text; cta: link label; icon: true adds the arrow icon after the label.
+{% endcomment %}<div class="{{ include.class | default: 'service-card' }}">
+{% if include.num %}<span class="service-num">{{ include.num }}</span>
+{% endif %}<h3><a href="{{ include.href }}">{{ include.title }}</a></h3>
+<p>{{ include.text }}</p>
+<a href="{{ include.href }}" class="service-link">{{ include.cta }}{% if include.icon %} {% include icon.html name="arrow-right" %}{% endif %}</a>
+</div>

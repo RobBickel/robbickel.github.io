@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting&hellip;</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="{{ page.redirect.to }}">
+  <meta http-equiv="refresh" content="0; url={{ page.redirect.to }}">
+  {%- comment %} jekyll-redirect-from uses this layout for every redirect_from / redirect_to. Carry the query string and
+  hash along so ad UTMs survive the hop. {% endcomment %}
+  <script>location.replace({{ page.redirect.to | jsonify }} + location.search + location.hash);</script>
+</head>
+<body>
+  <p>This page has moved to <a href="{{ page.redirect.to }}">{{ page.redirect.to }}</a>.</p>
+</body>
+</html>
